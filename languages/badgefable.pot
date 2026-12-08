@@ -1,0 +1,2215 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: BadgeFable 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 09:43+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: scripts/i18n.mjs\n"
+
+#: inc/Base/BadgeManager.php:53
+msgid "Sale (WooCommerce promotion)"
+msgstr ""
+
+#: inc/Base/BadgeManager.php:57
+#: inc/Base/DesignController.php:134
+#: inc/Base/StyleController.php:135
+msgid "New"
+msgstr ""
+
+#: inc/Base/BadgeManager.php:61
+msgid "Featured"
+msgstr ""
+
+#: inc/Base/BadgeManager.php:65
+msgid "Best Seller"
+msgstr ""
+
+#: inc/Base/BadgeManager.php:69
+#: templates/badgefable-metabox.php:48
+msgid "Custom text"
+msgstr ""
+
+#: inc/Base/BadgeManager.php:103
+msgid "BadgeFable badge"
+msgstr ""
+
+#: inc/Base/BaseController.php:30
+msgid "Activate BadgeFable Badges"
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:47
+#: templates/admin.php:96
+msgid "Pro license active — install the Pro version to unlock everything."
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:48
+#: templates/admin.php:97
+msgid ""
+"Your license is active on the Free code: upload badgefable-pro.zip "
+"(purchase email or Account) via Extensions → Add → Upload, then activate it."
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:49
+#: templates/admin.php:98
+msgid "Upload the Pro version"
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:50
+#: inc/Base/CheckoutNotice.php:113
+msgid "Open my Account"
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:88
+msgid "Thank you for your purchase!"
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:93
+msgid "Your %s license key and installation instructions were sent by email."
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:97
+msgid "Your license key and installation instructions were sent by email."
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:102
+msgid "Check the inbox of %s (and the spam folder after 5 min)."
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:109
+msgid "To activate Pro on this site:"
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:110
+msgid ""
+"1) Open Extensions, 2) click \"Activate License\" on the BadgeFable row, 3) "
+"paste the key and confirm."
+msgstr ""
+
+#: inc/Base/CheckoutNotice.php:111
+msgid "Open Extensions"
+msgstr ""
+
+#: inc/Base/DesignController.php:78
+msgid "Background theme"
+msgstr ""
+
+#: inc/Base/DesignController.php:79
+#: inc/Base/StyleController.php:876
+msgid "Badge text color"
+msgstr ""
+
+#: inc/Base/DesignController.php:80
+#: inc/Base/StyleController.php:868
+msgid "Font size (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:81
+#: inc/Base/StyleController.php:869
+msgid "Font weight"
+msgstr ""
+
+#: inc/Base/DesignController.php:82
+#: inc/Base/StyleController.php:870
+msgid "Text alignment"
+msgstr ""
+
+#: inc/Base/DesignController.php:83
+#: inc/Base/StyleController.php:871
+msgid "Text horizontal offset (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:84
+#: inc/Base/StyleController.php:872
+msgid "Text vertical offset (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:85
+#: inc/Base/StyleController.php:873
+msgid "Padding top/bottom (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:86
+#: inc/Base/StyleController.php:874
+msgid "Padding left/right (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:87
+#: inc/Base/StyleController.php:877
+msgid "Badge border width (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:88
+#: inc/Base/StyleController.php:878
+msgid "Badge border color"
+msgstr ""
+
+#: inc/Base/DesignController.php:89
+#: inc/Base/StyleController.php:879
+msgid "Badge corner radius (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:90
+#: inc/Base/StyleController.php:1005
+msgid "Shadow offset X (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:91
+#: inc/Base/StyleController.php:1006
+msgid "Shadow offset Y (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:92
+#: inc/Base/StyleController.php:1007
+msgid "Shadow blur (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:93
+#: inc/Base/StyleController.php:1008
+msgid "Shadow spread (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:94
+#: inc/Base/DesignController.php:1764
+#: inc/Base/StyleController.php:1017
+msgid "Shadow color"
+msgstr ""
+
+#: inc/Base/DesignController.php:95
+#: inc/Base/StyleController.php:1009
+msgid "Shadow opacity (%)"
+msgstr ""
+
+#: inc/Base/DesignController.php:96
+msgid "Custom image"
+msgstr ""
+
+#: inc/Base/DesignController.php:97
+#: inc/Base/DesignController.php:1360
+#: inc/Base/DesignController.php:1876
+msgid "Image height (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:98
+#: inc/Base/DesignController.php:1450
+msgid "Use image as the badge"
+msgstr ""
+
+#: inc/Base/DesignController.php:99
+#: inc/Base/DesignController.php:1451
+msgid "Image only (hide text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:100
+msgid "Icon"
+msgstr ""
+
+#: inc/Base/DesignController.php:101
+msgid "Custom icon (image)"
+msgstr ""
+
+#: inc/Base/DesignController.php:102
+#: inc/Base/StyleController.php:947
+msgid "Icon size (px)"
+msgstr ""
+
+#: inc/Base/DesignController.php:103
+#: inc/Base/StyleController.php:955
+msgid "Icon only (hide text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:106
+#: inc/Base/DesignController.php:1826
+msgid "Mobile size ratio (%)"
+msgstr ""
+
+#: inc/Base/DesignController.php:125
+#: inc/Base/DesignController.php:2035
+msgid "None (standard text badge)"
+msgstr ""
+
+#: inc/Base/DesignController.php:126
+#: inc/Base/StyleController.php:144
+msgid "Christmas"
+msgstr ""
+
+#: inc/Base/DesignController.php:127
+msgid "Easter"
+msgstr ""
+
+#: inc/Base/DesignController.php:128
+#: inc/Base/StyleController.php:121
+msgid "Party"
+msgstr ""
+
+#: inc/Base/DesignController.php:129
+msgid "Halloween"
+msgstr ""
+
+#: inc/Base/DesignController.php:130
+msgid "Classic promo"
+msgstr ""
+
+#: inc/Base/DesignController.php:135
+msgid "Sale"
+msgstr ""
+
+#: inc/Base/DesignController.php:136
+msgid "50 percent off"
+msgstr ""
+
+#: inc/Base/DesignController.php:137
+msgid "Best offer"
+msgstr ""
+
+#: inc/Base/DesignController.php:138
+msgid "Best"
+msgstr ""
+
+#: inc/Base/DesignController.php:139
+msgid "Hot"
+msgstr ""
+
+#: inc/Base/DesignController.php:140
+msgid "Special"
+msgstr ""
+
+#: inc/Base/DesignController.php:142
+msgid "New (no text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:143
+msgid "Sale (no text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:144
+msgid "50 percent off (no text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:145
+msgid "Best offer (no text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:146
+msgid "Best (no text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:147
+msgid "Hot (no text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:148
+msgid "Special (no text)"
+msgstr ""
+
+#: inc/Base/DesignController.php:151
+msgid "Starburst"
+msgstr ""
+
+#: inc/Base/DesignController.php:152
+msgid "Flash star"
+msgstr ""
+
+#: inc/Base/DesignController.php:153
+msgid "Rays star"
+msgstr ""
+
+#: inc/Base/DesignController.php:154
+msgid "Jagged star"
+msgstr ""
+
+#: inc/Base/DesignController.php:155
+msgid "Promo star"
+msgstr ""
+
+#: inc/Base/DesignController.php:156
+msgid "Impact star"
+msgstr ""
+
+#: inc/Base/DesignController.php:157
+msgid "Spark star"
+msgstr ""
+
+#: inc/Base/DesignController.php:158
+msgid "Octagon"
+msgstr ""
+
+#: inc/Base/DesignController.php:159
+msgid "Medallion"
+msgstr ""
+
+#: inc/Base/DesignController.php:160
+msgid "Faceted medallion"
+msgstr ""
+
+#: inc/Base/DesignController.php:161
+msgid "Cloud seal"
+msgstr ""
+
+#: inc/Base/DesignController.php:162
+msgid "Flower seal"
+msgstr ""
+
+#: inc/Base/DesignController.php:163
+msgid "Stamp"
+msgstr ""
+
+#: inc/Base/DesignController.php:164
+msgid "Wave seal"
+msgstr ""
+
+#: inc/Base/DesignController.php:165
+msgid "Fine sawtooth"
+msgstr ""
+
+#: inc/Base/DesignController.php:166
+msgid "Bold sawtooth"
+msgstr ""
+
+#: inc/Base/DesignController.php:167
+msgid "Micro sawtooth"
+msgstr ""
+
+#: inc/Base/DesignController.php:168
+msgid "Gear"
+msgstr ""
+
+#: inc/Base/DesignController.php:171
+msgid "Large circle"
+msgstr ""
+
+#: inc/Base/DesignController.php:172
+msgid "Wide oval"
+msgstr ""
+
+#: inc/Base/DesignController.php:173
+msgid "Soft square"
+msgstr ""
+
+#: inc/Base/DesignController.php:174
+msgid "Vertical rectangle"
+msgstr ""
+
+#: inc/Base/DesignController.php:175
+msgid "Pill / Capsule"
+msgstr ""
+
+#: inc/Base/DesignController.php:176
+msgid "Hexagon"
+msgstr ""
+
+#: inc/Base/DesignController.php:177
+msgid "Flat seal"
+msgstr ""
+
+#: inc/Base/DesignController.php:178
+#: inc/Base/StyleController.php:115
+msgid "Shield"
+msgstr ""
+
+#: inc/Base/DesignController.php:179
+msgid "Heart star"
+msgstr ""
+
+#: inc/Base/DesignController.php:180
+msgid "Flat gear"
+msgstr ""
+
+#: inc/Base/DesignController.php:181
+msgid "Scalloped round"
+msgstr ""
+
+#: inc/Base/DesignController.php:182
+msgid "Full banner"
+msgstr ""
+
+#: inc/Base/DesignController.php:183
+msgid "Horizontal label"
+msgstr ""
+
+#: inc/Base/DesignController.php:184
+msgid "Vertical label"
+msgstr ""
+
+#: inc/Base/DesignController.php:185
+msgid "Page corner"
+msgstr ""
+
+#: inc/Base/DesignController.php:186
+msgid "Heart rosette"
+msgstr ""
+
+#: inc/Base/DesignController.php:187
+msgid "Top ribbon"
+msgstr ""
+
+#: inc/Base/DesignController.php:188
+msgid "Simple octagon"
+msgstr ""
+
+#: inc/Base/DesignController.php:734
+#: inc/Base/DesignController.php:781
+#: templates/rules.php:386
+msgid "Badge"
+msgstr ""
+
+#: inc/Base/DesignController.php:1291
+#: inc/Base/DesignController.php:1454
+msgid "Badge image"
+msgstr ""
+
+#: inc/Base/DesignController.php:1292
+#: inc/Base/DesignController.php:1331
+msgid ""
+"Give the badge a visual: pick a built-in image (theme) or upload your own. "
+"The custom image wins over the built-in one; enable \"Use image as the "
+"badge\" to replace the whole badge."
+msgstr ""
+
+#: inc/Base/DesignController.php:1296
+#: templates/admin.php:277
+msgid "Per-type styles"
+msgstr ""
+
+#: inc/Base/DesignController.php:1300
+#: templates/admin.php:281
+msgid "Custom text styles"
+msgstr ""
+
+#: inc/Base/DesignController.php:1332
+msgid ""
+"Recommended format: SVG or WebP, otherwise PNG; landscape ratio around 3:1 "
+"(for example 300 x 100 px), optimized under 30 KB. An uploaded image is "
+"never cropped."
+msgstr ""
+
+#: inc/Base/DesignController.php:1337
+#: inc/Base/DesignController.php:1860
+msgid "Preset template"
+msgstr ""
+
+#: inc/Base/DesignController.php:1346
+#: inc/Base/DesignController.php:1862
+msgid "Predefined decorative image drawn behind the badge text."
+msgstr ""
+
+#: inc/Base/DesignController.php:1350
+#: inc/Base/DesignController.php:1866
+msgid "Your custom visual (PNG / SVG)"
+msgstr ""
+
+#: inc/Base/DesignController.php:1352
+#: inc/Base/DesignController.php:1868
+msgid ""
+"Wins over the built-in image. Shown inside the badge, or as the whole badge "
+"with the option below."
+msgstr ""
+
+#: inc/Base/DesignController.php:1448
+#: inc/Base/DesignController.php:1961
+#: inc/Base/DesignController.php:1976
+#: inc/Base/DesignController.php:1992
+#: inc/Base/DesignController.php:2008
+#: inc/Base/DesignController.php:2034
+msgid "— Inherit —"
+msgstr ""
+
+#: inc/Base/DesignController.php:1482
+msgid ""
+"Optional overrides for each badge type. Leave a field empty to inherit the "
+"default value above."
+msgstr ""
+
+#: inc/Base/DesignController.php:1519
+msgid ""
+"Style each custom badge text individually. Leave a field empty to inherit "
+"the type and global defaults. A custom text added elsewhere appears after "
+"refreshing this page."
+msgstr ""
+
+#: inc/Base/DesignController.php:1520
+msgid "New custom badge texts were detected."
+msgstr ""
+
+#: inc/Base/DesignController.php:1520
+msgid "Refresh this page to include them."
+msgstr ""
+
+#: inc/Base/DesignController.php:1520
+msgid "Refresh"
+msgstr ""
+
+#: inc/Base/DesignController.php:1523
+msgid ""
+"No custom badge text found yet. Add a custom badge to a product or a rule "
+"to style it here."
+msgstr ""
+
+#: inc/Base/DesignController.php:1561
+msgid "Badge types"
+msgstr ""
+
+#: inc/Base/DesignController.php:1562
+msgid "Custom badge texts"
+msgstr ""
+
+#: inc/Base/DesignController.php:1634
+#: inc/Base/StyleController.php:817
+msgid "Typography"
+msgstr ""
+
+#: inc/Base/DesignController.php:1635
+#: inc/Base/StyleController.php:821
+msgid "Spacing"
+msgstr ""
+
+#: inc/Base/DesignController.php:1672
+msgid "Background"
+msgstr ""
+
+#: inc/Base/DesignController.php:1756
+#: inc/Base/StyleController.php:833
+msgid "Shadow"
+msgstr ""
+
+#: inc/Base/DesignController.php:1824
+#: inc/Base/StyleController.php:847
+msgid "Mobile"
+msgstr ""
+
+#: inc/Base/DesignController.php:1834
+#: inc/Base/DesignController.php:1942
+msgid ""
+"Mobile size for this badge only. Empty = inherit the global mobile size. "
+"100% = same size as desktop."
+msgstr ""
+
+#: inc/Base/DesignController.php:1855
+msgid ""
+"Badge image for this group. Leave a field on “Inherit” to use the default "
+"value above; a custom upload wins over the built-in image."
+msgstr ""
+
+#: inc/Base/DesignController.php:1930
+#: inc/Base/StyleController.php:1219
+#: inc/Base/StyleController.php:1443
+msgid "Inherit"
+msgstr ""
+
+#: inc/Base/DesignController.php:1934
+#: inc/Base/StyleController.php:1107
+msgid ""
+"The text is centered by default (0). Negative moves it left, positive moves "
+"it right."
+msgstr ""
+
+#: inc/Base/DesignController.php:1938
+#: inc/Base/StyleController.php:1111
+msgid ""
+"The text is centered by default (0). Negative moves it up, positive moves "
+"it down."
+msgstr ""
+
+#: inc/Base/DesignController.php:1962
+#: templates/admin.php:63
+msgid "Yes"
+msgstr ""
+
+#: inc/Base/DesignController.php:1963
+#: templates/admin.php:64
+msgid "No"
+msgstr ""
+
+#: inc/Base/DesignController.php:1977
+msgid "Normal"
+msgstr ""
+
+#: inc/Base/DesignController.php:1978
+msgid "Semi-bold"
+msgstr ""
+
+#: inc/Base/DesignController.php:1979
+msgid "Bold"
+msgstr ""
+
+#: inc/Base/DesignController.php:1993
+#: inc/Base/StyleController.php:1160
+msgid "Left"
+msgstr ""
+
+#: inc/Base/DesignController.php:1994
+#: inc/Base/StyleController.php:1160
+msgid "Center"
+msgstr ""
+
+#: inc/Base/DesignController.php:1995
+#: inc/Base/StyleController.php:1160
+msgid "Right"
+msgstr ""
+
+#: inc/Base/DesignController.php:2009
+msgid "— No icon —"
+msgstr ""
+
+#: inc/Base/DesignController.php:2064
+#: inc/Base/Welcome.php:95
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: inc/Base/Enqueue.php:78
+msgid "No categories found."
+msgstr ""
+
+#: inc/Base/Enqueue.php:79
+msgid "No products found."
+msgstr ""
+
+#: inc/Base/Enqueue.php:80
+#: inc/Base/StyleController.php:1061
+msgid "Remove"
+msgstr ""
+
+#: inc/Base/Enqueue.php:82
+msgid "Show %1$s on %2$s. Trigger: %3$s."
+msgstr ""
+
+#: inc/Base/Enqueue.php:84
+msgid "products in %1$s"
+msgstr ""
+
+#: inc/Base/Enqueue.php:86
+msgid "products %1$s"
+msgstr ""
+
+#: inc/Base/Enqueue.php:88
+msgid "Excluded: %1$s."
+msgstr ""
+
+#: inc/Base/Enqueue.php:89
+msgid "the whole catalog"
+msgstr ""
+
+#: inc/Base/Enqueue.php:90
+msgid "no condition (all targeted products)"
+msgstr ""
+
+#: inc/Base/Enqueue.php:92
+msgid "at least one of: %1$s"
+msgstr ""
+
+#: inc/Base/Enqueue.php:93
+msgid " and "
+msgstr ""
+
+#: inc/Base/Enqueue.php:94
+msgid " or "
+msgstr ""
+
+#: inc/Base/Enqueue.php:95
+msgid ""
+"Two different category filters are active: products must match both the "
+"Category condition and the product scope. If the scope should be enough, "
+"remove the Category condition or use the same categories in both."
+msgstr ""
+
+#: inc/Base/Enqueue.php:96
+msgid ""
+"The same categories are used in the Category condition and in the product "
+"scope. The scope is redundant here; you can remove one of them."
+msgstr ""
+
+#: inc/Base/Enqueue.php:97
+msgid ""
+"The Category condition and the product scope apply opposite rules to the "
+"same category (include vs exclude): products in this category will never "
+"match. Remove the overlap or use different categories."
+msgstr ""
+
+#: inc/Base/Enqueue.php:98
+msgid ""
+"A category is both limited to and excluded in the product scope. Exclusions "
+"always win, so products in this category will never match. Remove one of "
+"them."
+msgstr ""
+
+#: inc/Base/Enqueue.php:99
+msgid ""
+"The same product is both limited to and excluded. Excluded products always "
+"win, so it will never match. Remove one of them."
+msgstr ""
+
+#: inc/Base/SettingsLinks.php:20
+#: inc/Base/StyleController.php:149
+#: inc/Base/Welcome.php:78
+#: templates/admin.php:115
+msgid "Settings"
+msgstr ""
+
+#: inc/Base/StyleController.php:90
+msgid "— None —"
+msgstr ""
+
+#: inc/Base/StyleController.php:91
+msgid "Star"
+msgstr ""
+
+#: inc/Base/StyleController.php:92
+msgid "Spark"
+msgstr ""
+
+#: inc/Base/StyleController.php:93
+msgid "Fire"
+msgstr ""
+
+#: inc/Base/StyleController.php:94
+msgid "Heart"
+msgstr ""
+
+#: inc/Base/StyleController.php:95
+msgid "Check"
+msgstr ""
+
+#: inc/Base/StyleController.php:96
+msgid "Gift"
+msgstr ""
+
+#: inc/Base/StyleController.php:97
+msgid "Bolt"
+msgstr ""
+
+#: inc/Base/StyleController.php:98
+msgid "Crown"
+msgstr ""
+
+#: inc/Base/StyleController.php:99
+msgid "Trophy"
+msgstr ""
+
+#: inc/Base/StyleController.php:100
+msgid "Diamond"
+msgstr ""
+
+#: inc/Base/StyleController.php:101
+msgid "Rocket"
+msgstr ""
+
+#: inc/Base/StyleController.php:102
+msgid "Thumbs up"
+msgstr ""
+
+#: inc/Base/StyleController.php:103
+msgid "Tag"
+msgstr ""
+
+#: inc/Base/StyleController.php:104
+msgid "Discount"
+msgstr ""
+
+#: inc/Base/StyleController.php:105
+msgid "Savings"
+msgstr ""
+
+#: inc/Base/StyleController.php:106
+msgid "Cart"
+msgstr ""
+
+#: inc/Base/StyleController.php:107
+msgid "Shipping"
+msgstr ""
+
+#: inc/Base/StyleController.php:108
+msgid "Clock"
+msgstr ""
+
+#: inc/Base/StyleController.php:109
+msgid "Calendar"
+msgstr ""
+
+#: inc/Base/StyleController.php:110
+msgid "Bell"
+msgstr ""
+
+#: inc/Base/StyleController.php:111
+msgid "Sun"
+msgstr ""
+
+#: inc/Base/StyleController.php:112
+msgid "Moon"
+msgstr ""
+
+#: inc/Base/StyleController.php:113
+msgid "Snowflake"
+msgstr ""
+
+#: inc/Base/StyleController.php:114
+msgid "Eco"
+msgstr ""
+
+#: inc/Base/StyleController.php:116
+msgid "Lock"
+msgstr ""
+
+#: inc/Base/StyleController.php:117
+msgid "Worldwide"
+msgstr ""
+
+#: inc/Base/StyleController.php:118
+msgid "Music"
+msgstr ""
+
+#: inc/Base/StyleController.php:119
+msgid "Flag"
+msgstr ""
+
+#: inc/Base/StyleController.php:120
+msgid "Sparkles"
+msgstr ""
+
+#: inc/Base/StyleController.php:122
+msgid "Medal"
+msgstr ""
+
+#: inc/Base/StyleController.php:123
+msgid "Key"
+msgstr ""
+
+#: inc/Base/StyleController.php:124
+msgid "Cashback"
+msgstr ""
+
+#: inc/Base/StyleController.php:125
+msgid "Payment"
+msgstr ""
+
+#: inc/Base/StyleController.php:126
+msgid "Package"
+msgstr ""
+
+#: inc/Base/StyleController.php:127
+msgid "Coupon"
+msgstr ""
+
+#: inc/Base/StyleController.php:128
+msgid "Limited offer"
+msgstr ""
+
+#: inc/Base/StyleController.php:129
+msgid "Target"
+msgstr ""
+
+#: inc/Base/StyleController.php:130
+msgid "Announcement"
+msgstr ""
+
+#: inc/Base/StyleController.php:131
+msgid "Verified"
+msgstr ""
+
+#: inc/Base/StyleController.php:132
+msgid "Not allowed"
+msgstr ""
+
+#: inc/Base/StyleController.php:133
+msgid "Warning"
+msgstr ""
+
+#: inc/Base/StyleController.php:134
+msgid "Info"
+msgstr ""
+
+#: inc/Base/StyleController.php:136
+#: templates/admin.php:188
+msgid "Free"
+msgstr ""
+
+#: inc/Base/StyleController.php:137
+msgid "Top rated"
+msgstr ""
+
+#: inc/Base/StyleController.php:138
+msgid "Perfect"
+msgstr ""
+
+#: inc/Base/StyleController.php:139
+msgid "Lucky"
+msgstr ""
+
+#: inc/Base/StyleController.php:140
+msgid "Recycle"
+msgstr ""
+
+#: inc/Base/StyleController.php:141
+msgid "Organic"
+msgstr ""
+
+#: inc/Base/StyleController.php:142
+msgid "Water"
+msgstr ""
+
+#: inc/Base/StyleController.php:143
+msgid "Flower"
+msgstr ""
+
+#: inc/Base/StyleController.php:145
+msgid "Pumpkin"
+msgstr ""
+
+#: inc/Base/StyleController.php:146
+msgid "Rainbow"
+msgstr ""
+
+#: inc/Base/StyleController.php:147
+msgid "Fast shipping"
+msgstr ""
+
+#: inc/Base/StyleController.php:148
+msgid "Home"
+msgstr ""
+
+#: inc/Base/StyleController.php:818
+msgid "Desktop badge text size, weight and alignment."
+msgstr ""
+
+#: inc/Base/StyleController.php:822
+msgid "Inner padding of the badge."
+msgstr ""
+
+#: inc/Base/StyleController.php:825
+msgid "Colors"
+msgstr ""
+
+#: inc/Base/StyleController.php:826
+msgid ""
+"Default colors applied to every badge type. A global background color "
+"applies to all badges; Pro lets you style each type separately."
+msgstr ""
+
+#: inc/Base/StyleController.php:829
+msgid "Appearance"
+msgstr ""
+
+#: inc/Base/StyleController.php:830
+msgid "Default border and corner radius applied to every badge type."
+msgstr ""
+
+#: inc/Base/StyleController.php:834
+#: inc/Base/StyleController.php:1002
+msgid ""
+"Drop shadow applied to every badge (and to the badge image / shape, "
+"following its outline). Pick a shadow color to enable it; the offset, blur "
+"and opacity fields then refine it."
+msgstr ""
+
+#: inc/Base/StyleController.php:838
+msgid "Badge icon"
+msgstr ""
+
+#: inc/Base/StyleController.php:839
+msgid ""
+"Small inline icon shown before the badge text. Use a built-in icon or "
+"upload your own image (the custom image replaces the built-in icon)."
+msgstr ""
+
+#: inc/Base/StyleController.php:843
+#: inc/Base/StyleController.php:880
+msgid "Position"
+msgstr ""
+
+#: inc/Base/StyleController.php:844
+msgid ""
+"Where badges sit on product images. Fine-tune small screens in the Mobile "
+"section."
+msgstr ""
+
+#: inc/Base/StyleController.php:848
+msgid ""
+"On screens up to 768px wide, every badge dimension is scaled automatically "
+"from the mobile size below, so there is nothing to repeat. Only use the "
+"advanced overrides if the automatic scaling is not what you want."
+msgstr ""
+
+#: inc/Base/StyleController.php:875
+msgid "Badge background"
+msgstr ""
+
+#: inc/Base/StyleController.php:881
+msgid "Horizontal offset (px)"
+msgstr ""
+
+#: inc/Base/StyleController.php:882
+msgid "Vertical offset (px)"
+msgstr ""
+
+#: inc/Base/StyleController.php:918
+msgid ""
+"Custom icon format: PNG or WebP with transparency, square, 128 x 128 px, "
+"optimized under 20 KB. SVG is reserved for the built-in icons."
+msgstr ""
+
+#: inc/Base/StyleController.php:923
+msgid "Built-in icon"
+msgstr ""
+
+#: inc/Base/StyleController.php:937
+msgid "Custom icon image"
+msgstr ""
+
+#: inc/Base/StyleController.php:939
+msgid "Replaces the built-in icon when set."
+msgstr ""
+
+#: inc/Base/StyleController.php:974
+msgid ""
+"On phones the badge is a proportional copy of the desktop design, so it is "
+"exactly the same but smaller. Set the ratio below; a specific badge type or "
+"custom text can override it in its own group."
+msgstr ""
+
+#: inc/Base/StyleController.php:978
+msgid "Proportional to desktop"
+msgstr ""
+
+#: inc/Base/StyleController.php:978
+msgid ""
+"Scale every dimension automatically from the desktop design. Uncheck to "
+"keep the desktop size on phones."
+msgstr ""
+
+#: inc/Base/StyleController.php:981
+msgid "Size ratio (%)"
+msgstr ""
+
+#: inc/Base/StyleController.php:983
+msgid ""
+"Percentage of the desktop size applied on screens up to 768px (100% = same "
+"size)."
+msgstr ""
+
+#: inc/Base/StyleController.php:1060
+msgid "Select image"
+msgstr ""
+
+#: inc/Base/StyleController.php:1130
+msgid ""
+"Leave empty for no shadow (the built-in default shadow is kept). Pick a "
+"color to enable the shadow above."
+msgstr ""
+
+#: inc/Base/StyleController.php:1134
+msgid "Border drawn around the badge box, not around the text or the image."
+msgstr ""
+
+#: inc/Base/StyleController.php:1163
+msgid "Top left"
+msgstr ""
+
+#: inc/Base/StyleController.php:1164
+msgid "Top right"
+msgstr ""
+
+#: inc/Base/StyleController.php:1165
+msgid "Bottom left"
+msgstr ""
+
+#: inc/Base/StyleController.php:1166
+msgid "Bottom right"
+msgstr ""
+
+#: inc/Base/StyleController.php:1177
+msgid ""
+"Only visible when the badge text wraps onto several lines or has a "
+"constrained width; a single-line badge shrinks to fit its text."
+msgstr ""
+
+#: inc/Base/StyleController.php:1237
+#: templates/rules.php:576
+msgid "Value"
+msgstr ""
+
+#: inc/Base/StyleController.php:1445
+msgid "Solid"
+msgstr ""
+
+#: inc/Base/StyleController.php:1446
+msgid "Gradient"
+msgstr ""
+
+#: inc/Base/StyleController.php:1448
+msgid "Badge background color"
+msgstr ""
+
+#: inc/Base/StyleController.php:1449
+msgid "Start color"
+msgstr ""
+
+#: inc/Base/StyleController.php:1470
+msgid "Additional colors"
+msgstr ""
+
+#: inc/Base/StyleController.php:1475
+msgid "Add color"
+msgstr ""
+
+#: inc/Base/StyleController.php:1481
+msgid "Gradient type"
+msgstr ""
+
+#: inc/Base/StyleController.php:1484
+msgid "Linear"
+msgstr ""
+
+#: inc/Base/StyleController.php:1485
+msgid "Radial"
+msgstr ""
+
+#: inc/Base/StyleController.php:1498
+msgid "Gradient angle (°)"
+msgstr ""
+
+#: inc/Base/StyleController.php:1518
+msgid "Remove color"
+msgstr ""
+
+#: inc/Base/Welcome.php:37
+msgid "Welcome to BadgeFable"
+msgstr ""
+
+#: inc/Base/Welcome.php:38
+msgid "Welcome"
+msgstr ""
+
+#: inc/Base/Welcome.php:75
+#: templates/welcome.php:5
+msgid "Welcome to BadgeFable!"
+msgstr ""
+
+#: inc/Base/Welcome.php:76
+msgid "Get started in 3 steps or jump straight to the settings."
+msgstr ""
+
+#: inc/Base/Welcome.php:77
+msgid "Open the Welcome screen"
+msgstr ""
+
+#: inc/Pages/Dashboard.php:41
+msgid "Dashboard"
+msgstr ""
+
+#: inc/Pages/Dashboard.php:48
+#: inc/Pages/Dashboard.php:49
+#: templates/admin.php:91
+#: templates/admin.php:159
+msgid "BadgeFable"
+msgstr ""
+
+#: inc/Pages/Dashboard.php:91
+msgid "Display badges on WooCommerce products."
+msgstr ""
+
+#: inc/Pages/RulesController.php:45
+msgid "You are not allowed to search categories."
+msgstr ""
+
+#: inc/Pages/RulesController.php:135
+msgid "You are not allowed to search products."
+msgstr ""
+
+#: inc/Pages/RulesController.php:316
+msgid "Untitled rule"
+msgstr ""
+
+#: inc/Pages/RulesController.php:382
+msgid "You are not allowed to manage BadgeFable rules."
+msgstr ""
+
+#: inc/Pages/RulesController.php:388
+msgid "BadgeFable Pro is required to manage automatic rules."
+msgstr ""
+
+#: templates/admin.php:26
+msgid "Sale badge"
+msgstr ""
+
+#: templates/admin.php:27
+msgid "New badge"
+msgstr ""
+
+#: templates/admin.php:28
+msgid "Featured badge"
+msgstr ""
+
+#: templates/admin.php:29
+msgid "Best Seller badge"
+msgstr ""
+
+#: templates/admin.php:30
+msgid "Custom badge"
+msgstr ""
+
+#: templates/admin.php:31
+msgid "Display on product cards"
+msgstr ""
+
+#: templates/admin.php:32
+msgid "Display on product page"
+msgstr ""
+
+#: templates/admin.php:33
+msgid "Preset styling"
+msgstr ""
+
+#: templates/admin.php:34
+msgid "Global colors (background, text, border)"
+msgstr ""
+
+#: templates/admin.php:35
+msgid "Global typography"
+msgstr ""
+
+#: templates/admin.php:36
+msgid "Global spacing"
+msgstr ""
+
+#: templates/admin.php:37
+msgid "Borders and corner radius"
+msgstr ""
+
+#: templates/admin.php:38
+msgid "Global position"
+msgstr ""
+
+#: templates/admin.php:39
+msgid "Built-in icons"
+msgstr ""
+
+#: templates/admin.php:40
+msgid "Global custom icon (upload)"
+msgstr ""
+
+#: templates/admin.php:41
+msgid "Style per badge type"
+msgstr ""
+
+#: templates/admin.php:42
+msgid "Style per custom text"
+msgstr ""
+
+#: templates/admin.php:43
+msgid "Badge image — preset template"
+msgstr ""
+
+#: templates/admin.php:44
+msgid "Badge image — custom visual"
+msgstr ""
+
+#: templates/admin.php:45
+msgid "Advanced positioning (multi-badges)"
+msgstr ""
+
+#: templates/admin.php:46
+msgid "Multiple simultaneous badges"
+msgstr ""
+
+#: templates/admin.php:47
+msgid "Badge order"
+msgstr ""
+
+#: templates/admin.php:48
+#: templates/admin.php:82
+#: templates/rules.php:357
+msgid "Automatic rules"
+msgstr ""
+
+#: templates/admin.php:49
+msgid "Automatic New badge duration"
+msgstr ""
+
+#: templates/admin.php:50
+msgid "Stock threshold"
+msgstr ""
+
+#: templates/admin.php:51
+msgid "Price conditions"
+msgstr ""
+
+#: templates/admin.php:52
+msgid "Category conditions"
+msgstr ""
+
+#: templates/admin.php:53
+#: templates/admin.php:85
+msgid "Scheduling"
+msgstr ""
+
+#: templates/admin.php:54
+msgid "AND / OR combination"
+msgstr ""
+
+#: templates/admin.php:55
+msgid "Exclusion rules"
+msgstr ""
+
+#: templates/admin.php:56
+msgid "Advanced variable products"
+msgstr ""
+
+#: templates/admin.php:57
+msgid "Manual assignment per product"
+msgstr ""
+
+#: templates/admin.php:58
+msgid "Display conflict handling"
+msgstr ""
+
+#: templates/admin.php:65
+msgid "Limited"
+msgstr ""
+
+#: templates/admin.php:66
+msgid "Basic"
+msgstr ""
+
+#: templates/admin.php:67
+msgid "Advanced"
+msgstr ""
+
+#: templates/admin.php:68
+msgid "Manual"
+msgstr ""
+
+#: templates/admin.php:69
+msgid "Automatic"
+msgstr ""
+
+#: templates/admin.php:70
+msgid "Manual + rules"
+msgstr ""
+
+#: templates/admin.php:82
+msgid "Date, stock, price and category conditions with AND/OR logic."
+msgstr ""
+
+#: templates/admin.php:83
+msgid "Low stock & sales"
+msgstr ""
+
+#: templates/admin.php:83
+msgid "Badge low stock, discounts and featured products automatically."
+msgstr ""
+
+#: templates/admin.php:84
+msgid "Multiple badges"
+msgstr ""
+
+#: templates/admin.php:84
+msgid "Display several badges with visual order and deduplication."
+msgstr ""
+
+#: templates/admin.php:85
+msgid "Start and end dates in the site timezone."
+msgstr ""
+
+#: templates/admin.php:86
+msgid "Advanced styling"
+msgstr ""
+
+#: templates/admin.php:86
+msgid ""
+"Per-type and per-text overrides for colors, typography, borders, icons and "
+"badge images."
+msgstr ""
+
+#: templates/admin.php:87
+msgid "Variable products"
+msgstr ""
+
+#: templates/admin.php:87
+msgid "Live badge per variation on the single product page."
+msgstr ""
+
+#: templates/admin.php:105
+msgid "BadgeFable Pro"
+msgstr ""
+
+#: templates/admin.php:106
+msgid "Unlock automatic rules, scheduling and advanced styling."
+msgstr ""
+
+#: templates/admin.php:108
+#: templates/admin.php:135
+#: templates/admin.php:181
+msgid "Go Pro"
+msgstr ""
+
+#: templates/admin.php:109
+#: templates/admin.php:235
+msgid "View Pro demo"
+msgstr ""
+
+#: templates/admin.php:125
+msgid "Automatic Rules"
+msgstr ""
+
+#: templates/admin.php:131
+#: templates/admin.php:158
+msgid "About"
+msgstr ""
+
+#: templates/admin.php:159
+msgid "highlights WooCommerce products with smart visual badges."
+msgstr ""
+
+#: templates/admin.php:161
+msgid ""
+"Pro: automatic rules, scheduling, multiple badges and advanced styling are "
+"unlocked."
+msgstr ""
+
+#: templates/admin.php:162
+msgid "Pro Features"
+msgstr ""
+
+#: templates/admin.php:173
+msgid ""
+"Free: manual Sale, New, Featured, Best Seller and custom badges on shop "
+"loops and single product pages."
+msgstr ""
+
+#: templates/admin.php:174
+msgid ""
+"Upgrade to Pro to automate badges, display several at once, style each type "
+"or custom text and add badge images."
+msgstr ""
+
+#: templates/admin.php:182
+msgid ""
+"BadgeFable Pro adds automatic rules, scheduling, multiple badges and "
+"advanced styling."
+msgstr ""
+
+#: templates/admin.php:187
+msgid "Feature"
+msgstr ""
+
+#: templates/admin.php:189
+msgid "Pro"
+msgstr ""
+
+#: templates/admin.php:203
+msgid "Why upgrade?"
+msgstr ""
+
+#: templates/admin.php:207
+msgid "Save time"
+msgstr ""
+
+#: templates/admin.php:208
+msgid "Set rules once and let BadgeFable badge your catalog automatically."
+msgstr ""
+
+#: templates/admin.php:212
+msgid "Stand out"
+msgstr ""
+
+#: templates/admin.php:213
+msgid ""
+"Highlight promotions, low stock and premium picks without editing each "
+"product."
+msgstr ""
+
+#: templates/admin.php:217
+msgid "Full control"
+msgstr ""
+
+#: templates/admin.php:218
+msgid "Multiple badges, advanced styling and badge images on every storefront."
+msgstr ""
+
+#: templates/admin.php:224
+msgid "Zero-effort upgrade"
+msgstr ""
+
+#: templates/admin.php:225
+msgid "Same settings and badges after switching to Pro, no re-editing."
+msgstr ""
+
+#: templates/admin.php:228
+msgid "Priority support included"
+msgstr ""
+
+#: templates/admin.php:229
+msgid "Get fast help to configure rules and design without technical roadblocks."
+msgstr ""
+
+#: templates/admin.php:234
+msgid "Go Pro now"
+msgstr ""
+
+#: templates/admin.php:242
+msgid "General Settings"
+msgstr ""
+
+#: templates/admin.php:243
+msgid ""
+"Enable or disable BadgeFable features globally. Badge choices made per "
+"product are saved on the product and are never affected by this page."
+msgstr ""
+
+#: templates/admin.php:262
+#: templates/admin.php:409
+msgid "General"
+msgstr ""
+
+#: templates/admin.php:320
+msgid "Settings sections"
+msgstr ""
+
+#: templates/admin.php:408
+msgid "Preview"
+msgstr ""
+
+#: templates/admin.php:410
+msgid "Toggle preview"
+msgstr ""
+
+#: templates/badgefable-metabox.php:32
+msgid "Enable a badge for this product"
+msgstr ""
+
+#: templates/badgefable-metabox.php:37
+#: templates/rules.php:498
+msgid "Badge type"
+msgstr ""
+
+#: templates/badgefable-metabox.php:53
+msgid ""
+"SALE only appears while WooCommerce marks the product as on sale. NEW, "
+"FEATURED and BEST SELLER are manual."
+msgstr ""
+
+#: templates/badgefable-metabox.php:58
+msgid "No badge displayed."
+msgstr ""
+
+#: templates/badgefable-metabox.php:63
+msgid "Badges are disabled globally: this badge will not display on the storefront."
+msgstr ""
+
+#: templates/badgefable-metabox.php:64
+#: templates/badgefable-metabox.php:68
+msgid "Open BadgeFable settings"
+msgstr ""
+
+#: templates/rules.php:131
+msgid "Search products..."
+msgstr ""
+
+#: templates/rules.php:131
+msgid "Search categories..."
+msgstr ""
+
+#: templates/rules.php:139
+msgid "Remove %s"
+msgstr ""
+
+#: templates/rules.php:191
+msgid "— Select —"
+msgstr ""
+
+#: templates/rules.php:192
+msgid "Publication date"
+msgstr ""
+
+#: templates/rules.php:193
+msgid "Stock level"
+msgstr ""
+
+#: templates/rules.php:194
+#: templates/rules.php:623
+msgid "Price"
+msgstr ""
+
+#: templates/rules.php:195
+#: templates/rules.php:556
+msgid "On sale"
+msgstr ""
+
+#: templates/rules.php:196
+msgid "Discount %"
+msgstr ""
+
+#: templates/rules.php:197
+msgid "Discount amount"
+msgstr ""
+
+#: templates/rules.php:198
+#: templates/rules.php:558
+msgid "Category"
+msgstr ""
+
+#: templates/rules.php:199
+msgid "Stock status"
+msgstr ""
+
+#: templates/rules.php:200
+msgid "Featured product"
+msgstr ""
+
+#: templates/rules.php:205
+msgid "Pick a condition, then a comparison and a value."
+msgstr ""
+
+#: templates/rules.php:215
+msgid "Product age in days. Value 30 = published in the last 30 days."
+msgstr ""
+
+#: templates/rules.php:216
+msgid "days"
+msgstr ""
+
+#: templates/rules.php:225
+msgid ""
+"Units left. Value 5 = 5 units or fewer. Variable products: Auto, Total, "
+"Parent only, Minimum or Maximum variation."
+msgstr ""
+
+#: templates/rules.php:226
+msgid "units"
+msgstr ""
+
+#: templates/rules.php:235
+msgid "Shop price. Value 200 with Greater than = above 200."
+msgstr ""
+
+#: templates/rules.php:245
+msgid "Has a sale price. Value and operator are ignored."
+msgstr ""
+
+#: templates/rules.php:255
+msgid "Percent off. Value 20 = 20% off or more."
+msgstr ""
+
+#: templates/rules.php:265
+msgid "Amount off in shop currency. Value 50 = 50 off or more."
+msgstr ""
+
+#: templates/rules.php:275
+msgid "Search and select one or more categories. In matches, Not in excludes."
+msgstr ""
+
+#: templates/rules.php:277
+msgid "Search categories…"
+msgstr ""
+
+#: templates/rules.php:285
+msgid "instock, outofstock or onbackorder. Operator ignored."
+msgstr ""
+
+#: templates/rules.php:295
+msgid "Marked as Featured. Value and operator are ignored."
+msgstr ""
+
+#: templates/rules.php:308
+msgid "Less than (<)"
+msgstr ""
+
+#: templates/rules.php:312
+msgid "Less or equal (<=)"
+msgstr ""
+
+#: templates/rules.php:316
+msgid "Greater than (>)"
+msgstr ""
+
+#: templates/rules.php:320
+msgid "Greater or equal (>=)"
+msgstr ""
+
+#: templates/rules.php:324
+msgid "Between (inclusive)"
+msgstr ""
+
+#: templates/rules.php:328
+msgid "In (matches)"
+msgstr ""
+
+#: templates/rules.php:332
+msgid "Not in (excludes)"
+msgstr ""
+
+#: templates/rules.php:343
+msgid "Rule deleted."
+msgstr ""
+
+#: templates/rules.php:345
+msgid "Badge limit saved."
+msgstr ""
+
+#: templates/rules.php:347
+msgid ""
+"Rule saved, but its Custom text is empty: this rule will not display a "
+"badge and no custom text will appear in Settings → Custom text styles. Edit "
+"the rule and fill “Badge text”."
+msgstr ""
+
+#: templates/rules.php:349
+msgid "Rule saved."
+msgstr ""
+
+#: templates/rules.php:359
+#: templates/rules.php:775
+msgid "Back to rules"
+msgstr ""
+
+#: templates/rules.php:361
+msgid "Add new rule"
+msgstr ""
+
+#: templates/rules.php:369
+msgid "Maximum automatic badges per product"
+msgstr ""
+
+#: templates/rules.php:372
+msgid "Save limit"
+msgstr ""
+
+#: templates/rules.php:374
+msgid ""
+"Limits how many automatic badges are displayed on one product, not how many "
+"rules you can save. A product can match several rules: duplicates are "
+"merged, then only the first badges by display order are kept."
+msgstr ""
+
+#: templates/rules.php:376
+msgid "0 = unlimited."
+msgstr ""
+
+#: templates/rules.php:381
+msgid "Saved rules"
+msgstr ""
+
+#: templates/rules.php:385
+msgid "Rule"
+msgstr ""
+
+#: templates/rules.php:387
+msgid "Conditions"
+msgstr ""
+
+#: templates/rules.php:388
+msgid "Order"
+msgstr ""
+
+#: templates/rules.php:389
+#: templates/rules.php:530
+msgid "Priority"
+msgstr ""
+
+#: templates/rules.php:390
+#: templates/rules.php:741
+msgid "Schedule"
+msgstr ""
+
+#: templates/rules.php:391
+#: templates/rules.php:489
+msgid "State"
+msgstr ""
+
+#: templates/rules.php:392
+msgid "Actions"
+msgstr ""
+
+#: templates/rules.php:398
+msgid "No automatic rule yet. Use Add new rule to create one."
+msgstr ""
+
+#: templates/rules.php:415
+msgid "from %s"
+msgstr ""
+
+#: templates/rules.php:422
+msgid "to %s"
+msgstr ""
+
+#: templates/rules.php:434
+msgid "%1$d condition(s), %2$s"
+msgstr ""
+
+#: templates/rules.php:445
+msgid "Enabled"
+msgstr ""
+
+#: templates/rules.php:447
+msgid "Disabled"
+msgstr ""
+
+#: templates/rules.php:451
+msgid "Edit"
+msgstr ""
+
+#: templates/rules.php:452
+msgid "Delete this rule?"
+msgstr ""
+
+#: templates/rules.php:456
+msgid "Delete"
+msgstr ""
+
+#: templates/rules.php:468
+msgid "Edit rule"
+msgstr ""
+
+#: templates/rules.php:468
+msgid "Add a new rule"
+msgstr ""
+
+#: templates/rules.php:476
+msgid "Fields marked with * are required."
+msgstr ""
+
+#: templates/rules.php:477
+msgid "Rule summary"
+msgstr ""
+
+#: templates/rules.php:482
+msgid "Internal name"
+msgstr ""
+
+#: templates/rules.php:485
+msgid "Required. Used to identify this rule in the list."
+msgstr ""
+
+#: templates/rules.php:493
+msgid "Rule enabled"
+msgstr ""
+
+#: templates/rules.php:505
+msgid "Use Custom text for labels such as LOW STOCK, PREMIUM, ORGANIC or HOT DEAL."
+msgstr ""
+
+#: templates/rules.php:509
+msgid "Badge text"
+msgstr ""
+
+#: templates/rules.php:512
+msgid ""
+"Required for Custom text: this becomes the badge label and appears in "
+"Settings → Custom text styles. Maximum 40 characters."
+msgstr ""
+
+#: templates/rules.php:516
+msgid "Logic"
+msgstr ""
+
+#: templates/rules.php:518
+msgid "All conditions (AND)"
+msgstr ""
+
+#: templates/rules.php:519
+msgid "At least one condition (OR)"
+msgstr ""
+
+#: templates/rules.php:523
+msgid "Display order"
+msgstr ""
+
+#: templates/rules.php:526
+msgid ""
+"Lowest order displays first. Priority decides conflicts between rules of "
+"the same configuration; order only breaks priority ties."
+msgstr ""
+
+#: templates/rules.php:533
+msgid ""
+"When two rules share the same trigger configuration but different values, "
+"the higher priority wins and only that badge is shown. Ties fall back to "
+"Display order. Default 0."
+msgstr ""
+
+#: templates/rules.php:538
+msgid "Trigger conditions"
+msgstr ""
+
+#: templates/rules.php:539
+msgid "The badge is shown when these conditions match."
+msgstr ""
+
+#: templates/rules.php:541
+msgid "How conditions work"
+msgstr ""
+
+#: templates/rules.php:543
+msgid ""
+"What to test: pick the product information (publication date, stock, price, "
+"category…)."
+msgstr ""
+
+#: templates/rules.php:544
+msgid ""
+"Which value: for dates, prices and stock, choose what to read. Leave "
+"Default for other conditions."
+msgstr ""
+
+#: templates/rules.php:545
+msgid "Comparison: choose the operator. Between only works with Price."
+msgstr ""
+
+#: templates/rules.php:546
+msgid ""
+"Value: enter a number (days, units, amount) or category IDs. Value 2 is "
+"only used with Between."
+msgstr ""
+
+#: templates/rules.php:547
+msgid ""
+"Extra filters: optional restrictions shown only for stock and category "
+"conditions."
+msgstr ""
+
+#: templates/rules.php:549
+msgid ""
+"Example: to badge products published in the last 30 days, choose "
+"Publication date + Published date + Less or equal + value 30."
+msgstr ""
+
+#: templates/rules.php:552
+msgid "Quick start:"
+msgstr ""
+
+#: templates/rules.php:553
+msgid "New product (last 30 days)"
+msgstr ""
+
+#: templates/rules.php:554
+msgid "Low stock (5 or fewer)"
+msgstr ""
+
+#: templates/rules.php:555
+msgid "Premium price (over 200)"
+msgstr ""
+
+#: templates/rules.php:557
+msgid "Discount (20% or more)"
+msgstr ""
+
+#: templates/rules.php:573
+msgid "Condition"
+msgstr ""
+
+#: templates/rules.php:574
+msgid "Source"
+msgstr ""
+
+#: templates/rules.php:575
+msgid "Operator"
+msgstr ""
+
+#: templates/rules.php:577
+msgid "Value 2"
+msgstr ""
+
+#: templates/rules.php:578
+msgid "Options"
+msgstr ""
+
+#: templates/rules.php:618
+msgid "Default"
+msgstr ""
+
+#: templates/rules.php:619
+msgid "Date"
+msgstr ""
+
+#: templates/rules.php:620
+msgid "Published date"
+msgstr ""
+
+#: templates/rules.php:621
+msgid "Modified date"
+msgstr ""
+
+#: templates/rules.php:624
+msgid "Active price"
+msgstr ""
+
+#: templates/rules.php:625
+msgid "Regular price"
+msgstr ""
+
+#: templates/rules.php:626
+msgid "Sale price"
+msgstr ""
+
+#: templates/rules.php:627
+msgid "Min variation"
+msgstr ""
+
+#: templates/rules.php:628
+msgid "Max variation"
+msgstr ""
+
+#: templates/rules.php:630
+msgid "Stock"
+msgstr ""
+
+#: templates/rules.php:631
+msgid "Auto"
+msgstr ""
+
+#: templates/rules.php:632
+msgid "Total"
+msgstr ""
+
+#: templates/rules.php:633
+msgid "Parent only"
+msgstr ""
+
+#: templates/rules.php:634
+msgid "Minimum variation"
+msgstr ""
+
+#: templates/rules.php:635
+msgid "Maximum variation"
+msgstr ""
+
+#: templates/rules.php:671
+msgid "Only with Between"
+msgstr ""
+
+#: templates/rules.php:674
+msgid "Managed stock only"
+msgstr ""
+
+#: templates/rules.php:675
+msgid "Exclude out of stock"
+msgstr ""
+
+#: templates/rules.php:676
+#: templates/rules.php:721
+msgid "Include subcategories"
+msgstr ""
+
+#: templates/rules.php:678
+msgid "Remove condition (applied when you update the rule)"
+msgstr ""
+
+#: templates/rules.php:678
+msgid "Remove condition"
+msgstr ""
+
+#: templates/rules.php:689
+msgid "Add condition"
+msgstr ""
+
+#: templates/rules.php:691
+msgid "Removing a saved condition takes effect after you click Update rule."
+msgstr ""
+
+#: templates/rules.php:698
+msgid "Remove this saved condition? Click Update rule to apply the change."
+msgstr ""
+
+#: templates/rules.php:699
+msgid "Condition removed. Click Update rule to save the change."
+msgstr ""
+
+#: templates/rules.php:700
+msgid ""
+"No conditions left. Saved as is, this rule would apply to all targeted "
+"products. Add a condition or disable the rule."
+msgstr ""
+
+#: templates/rules.php:703
+msgid "Product scope"
+msgstr ""
+
+#: templates/rules.php:704
+msgid ""
+"Leave everything empty to apply this rule to the whole catalog. Exclusions "
+"always win over inclusions. Category and product inclusions are combined "
+"with OR."
+msgstr ""
+
+#: templates/rules.php:705
+msgid ""
+"This is a scope, not a trigger: the trigger conditions above must also "
+"match. The scope always applies, even with OR logic."
+msgstr ""
+
+#: templates/rules.php:709
+msgid "Limit to categories"
+msgstr ""
+
+#: templates/rules.php:715
+msgid "Never apply to these categories"
+msgstr ""
+
+#: templates/rules.php:723
+msgid "Include subcategories when matching included categories"
+msgstr ""
+
+#: templates/rules.php:727
+msgid "Limit to products"
+msgstr ""
+
+#: templates/rules.php:730
+msgid ""
+"Search by name, SKU or ID. Product and category inclusions are combined "
+"with OR."
+msgstr ""
+
+#: templates/rules.php:734
+msgid "Never apply to these products"
+msgstr ""
+
+#: templates/rules.php:750
+msgid "Site time now: %1$s (%2$s). Enter the dates below in this timezone."
+msgstr ""
+
+#: templates/rules.php:755
+msgid "Enter the dates below in the site timezone."
+msgstr ""
+
+#: templates/rules.php:761
+msgid "Start"
+msgstr ""
+
+#: templates/rules.php:765
+msgid "End"
+msgstr ""
+
+#: templates/rules.php:768
+msgid "Site timezone. Leave empty for no start/end limit."
+msgstr ""
+
+#: templates/rules.php:774
+msgid "Update rule"
+msgstr ""
+
+#: templates/rules.php:774
+msgid "Create rule"
+msgstr ""
+
+#: templates/welcome.php:6
+msgid "Highlight your WooCommerce products with smart badges in 3 steps:"
+msgstr ""
+
+#: templates/welcome.php:8
+msgid "Keep WooCommerce active."
+msgstr ""
+
+#: templates/welcome.php:9
+msgid "Edit a product and enable a BadgeFable badge."
+msgstr ""
+
+#: templates/welcome.php:10
+msgid "Check the badge on the shop loop and the single product page."
+msgstr ""
+
+#: templates/welcome.php:12
+msgid "Open Settings"
+msgstr ""

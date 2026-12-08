@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<ruleset name="BadgeFable">
+	<description>WordPress Coding Standards for BadgeFable.</description>
+
+	<file>.</file>
+
+	<exclude-pattern>/vendor/*</exclude-pattern>
+	<exclude-pattern>/node_modules/*</exclude-pattern>
+	<exclude-pattern>/build/*</exclude-pattern>
+	<exclude-pattern>/tests/*</exclude-pattern>
+	<!-- CLI tooling that never ships in the .org ZIP (see .distignore); its
+	     echo()/file_get_contents() are CLI output, not HTML. -->
+	<exclude-pattern>/scripts/*</exclude-pattern>
+
+	<arg name="extensions" value="php"/>
+	<arg value="psp"/>
+	<arg name="colors"/>
+
+	<rule ref="WordPress">
+		<exclude name="WordPress.Files.FileName"/>
+		<!-- Project convention: PSR-4 classes with camelCase methods. -->
+		<exclude name="WordPress.NamingConventions.ValidFunctionName.MethodNameInvalid"/>
+	</rule>
+
+	<rule ref="PHPCompatibility"/>
+	<config name="testVersion" value="7.4-"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array" value="badgefable"/>
+		</properties>
+	</rule>
+</ruleset>

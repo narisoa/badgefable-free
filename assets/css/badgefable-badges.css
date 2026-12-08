@@ -1,0 +1,94 @@
+/* BadgeFable — front-end badges (Free). */
+.woocommerce ul.products li.product,
+.woocommerce-page ul.products li.product,
+.wc-block-grid__product {
+	position: relative;
+}
+
+.woocommerce-product-gallery__image {
+	position: relative;
+}
+
+/* Positioning context that wraps only the loop product image, so the
+   design offsets (top/bottom/left/right) keep badges inside the picture. */
+.badgefable-image-wrap {
+	position: relative;
+	display: block;
+}
+
+/* Remove the inline descender gap so the wrapper hugs the image exactly. */
+.badgefable-image-wrap > img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.badgefable-badge-wrap {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 9;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 6px;
+	max-width: 100%;
+	pointer-events: none;
+	margin: 0;
+	padding: 0;
+}
+
+.badgefable-badge-wrap-single {
+	top: 0;
+	left: 0;
+}
+
+.badgefable-badge {
+	position: relative;
+	top: 8px;
+	left: 8px;
+	display: inline-block;
+	max-width: 100%;
+	padding: 4px 10px;
+	border-radius: 4px;
+	background: #0f766e;
+	--badge-bg: #0f766e;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1.25;
+	letter-spacing: 0.02em;
+	text-align: center;
+	text-transform: uppercase;
+	overflow-wrap: anywhere;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.badgefable-badge-sale {
+	background: #dc2626;
+	--badge-bg: #dc2626;
+}
+
+.badgefable-badge-new {
+	background: #2563eb;
+	--badge-bg: #2563eb;
+}
+
+.badgefable-badge-featured {
+	background: #7c3aed;
+	--badge-bg: #7c3aed;
+}
+
+.badgefable-badge-bestseller {
+	background: #c2410c;
+	--badge-bg: #c2410c;
+}
+
+.badgefable-badge-custom {
+	background: #0f766e;
+	--badge-bg: #0f766e;
+}
+
+/* Mobile sizing is handled entirely by the responsive scale in the inline
+   settings CSS (see StyleController::buildBaseCss()), so the front stylesheet
+   only carries the desktop defaults. */

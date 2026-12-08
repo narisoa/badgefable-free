@@ -1,0 +1,23 @@
+includes:
+	- vendor/szepeviktor/phpstan-wordpress/extension.neon
+
+parameters:
+	level: 5
+	paths:
+		- inc
+		- templates
+		- badgefable.php
+	bootstrapFiles:
+		- vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php
+	scanDirectories:
+		- vendor/freemius
+	# Guards written for defensive runtime safety are reported as "always"
+	# when the docblock types are taken literally; keep the analysis useful.
+	treatPhpDocTypesAsCertain: false
+	ignoreErrors:
+		# Templates are include()d from class methods, so $this is always defined.
+		- '#Variable \$this might not be defined#'
+		# esc_attr()/esc_html() accept int at runtime (PHP coerces to string).
+		- '#Parameter \#1 \$text of function (esc_attr|esc_html) expects string, int given#'
+		# Freemius official Free-loader boilerplate: set_basename( true, __FILE__ ).
+		- '#Parameter \#1 \$is_premium of method Freemius::set_basename\(\) expects string, true given#'

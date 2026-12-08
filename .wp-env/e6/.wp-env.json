@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/wp-env.json",
+	"phpVersion": "8.2",
+	"port": 8806,
+	"testsPort": 8906,
+	"testsEnvironment": false,
+	"themes": [
+		"https://downloads.wordpress.org/theme/blocksy.zip",
+		"https://downloads.wordpress.org/theme/hello-elementor.zip"
+	],
+	"plugins": [
+		"https://downloads.wordpress.org/plugin/woocommerce.11.3.1.zip",
+		"https://downloads.wordpress.org/plugin/elementor.zip",
+		"../.."
+	],
+	"config": {
+		"WP_DEBUG": true,
+		"WP_DEBUG_LOG": true,
+		"WP_DEBUG_DISPLAY": false
+	}
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Christmas">
+  <defs>
+    <linearGradient id="badgefable-xmas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b91c1c"/>
+      <stop offset="1" stop-color="#166534"/>
+    </linearGradient>
+    <g id="badgefable-flake" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round">
+      <line x1="0" y1="-6" x2="0" y2="6"/>
+      <line x1="-5.2" y1="-3" x2="5.2" y2="3"/>
+      <line x1="-5.2" y1="3" x2="5.2" y2="-3"/>
+    </g>
+  </defs>
+  <rect width="300" height="100" fill="url(#badgefable-xmas)"/>
+  <g fill="#ffffff" opacity="0.9">
+    <use href="#badgefable-flake" x="30" y="24"/>
+    <use href="#badgefable-flake" x="110" y="70"/>
+    <use href="#badgefable-flake" x="190" y="30"/>
+    <use href="#badgefable-flake" x="265" y="72"/>
+  </g>
+  <g fill="#ffffff" opacity="0.35">
+    <circle cx="70" cy="60" r="1.6"/>
+    <circle cx="150" cy="18" r="1.6"/>
+    <circle cx="225" cy="55" r="1.6"/>
+    <circle cx="20" cy="82" r="1.6"/>
+    <circle cx="280" cy="20" r="1.6"/>
+  </g>
+</svg>

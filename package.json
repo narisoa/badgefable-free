@@ -1,0 +1,18 @@
+{
+	"name": "badgefable",
+	"version": "1.0.0",
+	"description": "Smart badges for WooCommerce products (manual badges in Free, automatic rules in Pro).",
+	"author": "i-NariDigit",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"i18n": "node scripts/i18n.mjs extract && node scripts/i18n.mjs compile",
+		"i18n:compile": "node scripts/i18n.mjs compile",
+		"i18n:extract": "node scripts/i18n.mjs extract",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^33.0.0",
+		"gettext-parser": "^1.4.0"
+	}
+}

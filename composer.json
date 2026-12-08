@@ -1,0 +1,32 @@
+{
+    "name": "badgefable/badgefable",
+    "description": "Smart badges for WooCommerce products.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "i-NariDigit"
+        }
+    ],
+    "require-dev": {
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "phpcompatibility/php-compatibility": "^9.3",
+        "phpstan/phpstan": "^1.10",
+        "szepeviktor/phpstan-wordpress": "^1.3",
+        "wp-coding-standards/wpcs": "^3.0",
+        "php-stubs/woocommerce-stubs": "^11.3"
+    },
+    "autoload": {
+        "psr-4": {"Inc\\": "./inc"}
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "scripts": {
+        "phpcs": "phpcs",
+        "phpcbf": "phpcbf",
+        "phpstan": "phpstan analyse --configuration=phpstan.neon.dist --memory-limit=2G"
+    }
+}

@@ -1,0 +1,2255 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: BadgeFable 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-30 21:55+0000\n"
+"PO-Revision-Date: 2026-10-30 22:40+0000\n"
+"Language-Team: Français\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: scripts/i18n.mjs\n"
+"Language: fr_FR\n"
+
+#: inc/Base/BadgeManager.php:53
+msgid "Sale (WooCommerce promotion)"
+msgstr "Promotion (offre WooCommerce)"
+
+#: inc/Base/BadgeManager.php:57
+msgid "New"
+msgstr "Nouveau"
+
+#: inc/Base/BadgeManager.php:61
+msgid "Featured"
+msgstr "En vedette"
+
+#: inc/Base/BadgeManager.php:65
+msgid "Best Seller"
+msgstr "Meilleure vente"
+
+#: inc/Base/BadgeManager.php:69
+#: templates/badgefable-metabox.php:48
+msgid "Custom text"
+msgstr "Texte personnalisé"
+
+#: inc/Base/BadgeManager.php:103
+msgid "BadgeFable badge"
+msgstr "Badge BadgeFable"
+
+#: inc/Base/BaseController.php:30
+msgid "Activate BadgeFable Badges"
+msgstr "Activer les badges BadgeFable"
+
+#: inc/Base/CheckoutNotice.php:47
+#: templates/admin.php:74
+msgid "Pro license active — install the Pro version to unlock everything."
+msgstr "Licence Pro active — installez la version Pro pour tout débloquer."
+
+#: inc/Base/CheckoutNotice.php:48
+#: templates/admin.php:75
+msgid ""
+"Your license is active on the Free code: upload badgefable-pro.zip (purchase "
+"email or Account) via Extensions → Add → Upload, then activate it."
+msgstr ""
+"Votre licence est active sur le code Free : téléversez badgefable-pro.zip "
+"(e-mail d'achat ou Compte) via Extensions → Ajouter → Téléverser, puis "
+"activez-le."
+
+#: inc/Base/CheckoutNotice.php:49
+#: templates/admin.php:76
+msgid "Upload the Pro version"
+msgstr "Téléverser la version Pro"
+
+#: inc/Base/CheckoutNotice.php:50
+#: inc/Base/CheckoutNotice.php:113
+msgid "Open my Account"
+msgstr "Ouvrir mon compte"
+
+#: inc/Base/CheckoutNotice.php:88
+msgid "Thank you for your purchase!"
+msgstr "Merci pour votre achat !"
+
+#: inc/Base/CheckoutNotice.php:93
+msgid "Your %s license key and installation instructions were sent by email."
+msgstr ""
+"Votre clé de licence %s et les instructions d'installation ont été envoyées "
+"par e-mail."
+
+#: inc/Base/CheckoutNotice.php:97
+msgid "Your license key and installation instructions were sent by email."
+msgstr ""
+"Votre clé de licence et les instructions d'installation ont été envoyées "
+"par e-mail."
+
+#: inc/Base/CheckoutNotice.php:102
+msgid "Check the inbox of %s (and the spam folder after 5 min)."
+msgstr "Vérifiez la boîte de réception de %s (et les spams après 5 min)."
+
+#: inc/Base/CheckoutNotice.php:109
+msgid "To activate Pro on this site:"
+msgstr "Pour activer Pro sur ce site :"
+
+#: inc/Base/CheckoutNotice.php:110
+msgid ""
+"1) Open Extensions, 2) click \"Activate License\" on the BadgeFable row, 3) "
+"paste the key and confirm."
+msgstr ""
+"1) Ouvrez Extensions, 2) cliquez sur « Activer la licence » sur la ligne "
+"BadgeFable, 3) collez la clé et confirmez."
+
+#: inc/Base/CheckoutNotice.php:111
+msgid "Open Extensions"
+msgstr "Ouvrir les extensions"
+
+#: inc/Base/DesignController.php:74
+msgid "— None —"
+msgstr "— Aucune —"
+
+#: inc/Base/DesignController.php:75
+msgid "Star"
+msgstr "Étoile"
+
+#: inc/Base/DesignController.php:76
+msgid "Spark"
+msgstr "Étincelle"
+
+#: inc/Base/DesignController.php:77
+msgid "Fire"
+msgstr "Flamme"
+
+#: inc/Base/DesignController.php:78
+msgid "Heart"
+msgstr "Cœur"
+
+#: inc/Base/DesignController.php:79
+msgid "Check"
+msgstr "Coche"
+
+#: inc/Base/DesignController.php:80
+msgid "Gift"
+msgstr "Cadeau"
+
+msgid "Bolt"
+msgstr "Éclair"
+
+msgid "Crown"
+msgstr "Couronne"
+
+msgid "Trophy"
+msgstr "Trophée"
+
+msgid "Diamond"
+msgstr "Diamant"
+
+msgid "Rocket"
+msgstr "Fusée"
+
+msgid "Thumbs up"
+msgstr "Pouce levé"
+
+msgid "Tag"
+msgstr "Étiquette"
+
+msgid "Discount"
+msgstr "Remise"
+
+msgid "Savings"
+msgstr "Économies"
+
+msgid "Cart"
+msgstr "Panier"
+
+msgid "Shipping"
+msgstr "Livraison"
+
+msgid "Clock"
+msgstr "Horloge"
+
+msgid "Calendar"
+msgstr "Calendrier"
+
+msgid "Bell"
+msgstr "Cloche"
+
+msgid "Sun"
+msgstr "Soleil"
+
+msgid "Moon"
+msgstr "Lune"
+
+msgid "Snowflake"
+msgstr "Flocon"
+
+msgid "Eco"
+msgstr "Écolo"
+
+msgid "Shield"
+msgstr "Bouclier"
+
+msgid "Lock"
+msgstr "Verrou"
+
+msgid "Worldwide"
+msgstr "International"
+
+msgid "Music"
+msgstr "Musique"
+
+msgid "Flag"
+msgstr "Drapeau"
+
+#: inc/Base/DesignController.php:168
+#: templates/rules.php:283
+msgid "Badge"
+msgstr "Badge"
+
+#: inc/Base/DesignController.php:339
+msgid "Typography"
+msgstr "Typographie"
+
+#: inc/Base/DesignController.php:340
+msgid "Badge text size, weight and alignment."
+msgstr "Taille, graisse et alignement du texte du badge."
+
+#: inc/Base/DesignController.php:343
+msgid "Spacing"
+msgstr "Espacement"
+
+#: inc/Base/DesignController.php:344
+msgid "Inner padding of the badge."
+msgstr "Marges internes du badge."
+
+#: inc/Base/DesignController.php:388
+msgid "Appearance"
+msgstr "Apparence"
+
+#: inc/Base/DesignController.php:389
+msgid "Border, radius, image and icon."
+msgstr "Bordure, rayon, image et icône."
+
+#: inc/Base/DesignController.php:392
+msgid "Badge colors"
+msgstr "Couleurs des badges"
+
+#: inc/Base/DesignController.php:393
+msgid ""
+"Set a background color for each badge type. The Background color field "
+"above overrides all of them when filled; an empty per-type field uses the "
+"built-in color."
+msgstr ""
+"Définissez une couleur de fond pour chaque type de badge. Le champ « "
+"Couleur de fond » ci-dessus les remplace toutes lorsqu'il est rempli ; un "
+"champ par type laissé vide utilise la couleur intégrée."
+
+#: inc/Base/DesignController.php:396
+#: inc/Base/DesignController.php:431
+msgid "Position"
+msgstr "Position"
+
+msgid "Desktop badge text size, weight and alignment."
+msgstr "Taille, graisse et alignement du texte du badge sur ordinateur."
+
+msgid "Where badges sit on product images. Fine-tune small screens in the Mobile section."
+msgstr "Emplacement des badges sur les images produit. Ajustez les petits écrans dans la section Mobile."
+
+msgid "Mobile"
+msgstr "Mobile"
+
+msgid "Separate overrides applied on screens up to 768px wide, so badges stay readable and well placed on phones. These values do not affect the desktop layout."
+msgstr "Réglages distincts appliqués sur les écrans jusqu'à 768 px de large, pour que les badges restent lisibles et bien placés sur téléphone. Ces valeurs n'affectent pas l'affichage sur ordinateur."
+
+msgid "On screens up to 768px wide, every badge dimension is scaled automatically from the mobile size below, so there is nothing to repeat. Only use the advanced overrides if the automatic scaling is not what you want."
+msgstr "Sur les écrans jusqu'à 768 px de large, toutes les dimensions du badge sont mises à l'échelle automatiquement à partir de la taille mobile ci-dessous : rien à répéter. N'utilisez les surcharges avancées que si la mise à l'échelle automatique ne vous convient pas."
+
+msgid "Mobile size (%)"
+msgstr "Taille mobile (%)"
+
+msgid "100% = same size as desktop. 80% keeps the whole badge (text, padding, icon, image, shadow and position) proportional on phones."
+msgstr "100 % = même taille qu'en desktop. 80 % conserve tout le badge (texte, espacement, icône, image, ombre et position) proportionnel sur téléphone."
+
+msgid "Advanced overrides (optional)"
+msgstr "Surcharges avancées (facultatif)"
+
+msgid "Leave a field empty to use the automatic proportional value based on the mobile size."
+msgstr "Laissez un champ vide pour utiliser la valeur proportionnelle automatique basée sur la taille mobile."
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Mobile is a proportional copy of the desktop design: pick a size and every dimension is scaled automatically. Turn it off to set the mobile values manually."
+msgstr "Le mobile est une copie proportionnelle du design desktop : choisissez une taille et toutes les dimensions sont mises à l'échelle automatiquement. Désactivez-le pour régler les valeurs mobiles manuellement."
+
+msgid "Proportional to desktop"
+msgstr "Proportionnel au desktop"
+
+msgid "Scale every dimension automatically from the desktop design. Uncheck to set the mobile values manually."
+msgstr "Met à l'échelle toutes les dimensions automatiquement depuis le design desktop. Décochez pour régler les valeurs mobiles manuellement."
+
+msgid "Size ratio (%)"
+msgstr "Rapport de taille (%)"
+
+msgid "Percentage of the desktop size applied on screens up to 768px (100% = same size)."
+msgstr "Pourcentage de la taille desktop appliqué sur les écrans jusqu'à 768 px (100 % = même taille)."
+
+msgid "Mobile size ratio (%)"
+msgstr "Rapport de taille mobile (%)"
+
+msgid "Mobile size for this badge only. Empty = inherit the global mobile size. 100% = same size as desktop."
+msgstr "Taille mobile pour ce badge uniquement. Vide = hérite de la taille mobile globale. 100 % = même taille qu'en desktop."
+
+msgid "On phones the badge is a proportional copy of the desktop design, so it is exactly the same but smaller. Set the ratio below; a specific badge type or custom text can override it in its own group."
+msgstr "Sur téléphone, le badge est une copie proportionnelle du design desktop : identique mais plus petit. Réglez le rapport ci-dessous ; un type de badge ou un texte personnalisé peut le remplacer dans son propre groupe."
+
+msgid "Scale every dimension automatically from the desktop design. Uncheck to keep the desktop size on phones."
+msgstr "Met toutes les dimensions à l'échelle automatiquement depuis le design desktop. Décochez pour conserver la taille desktop sur téléphone."
+
+
+
+#: inc/Base/DesignController.php:352
+msgid "Where badges sit on product images, including mobile offsets."
+msgstr ""
+"Emplacement des badges sur les images produit, y compris les décalages "
+"mobiles."
+
+#: inc/Base/DesignController.php:369
+msgid "Font size (px)"
+msgstr "Taille de police (px)"
+
+#: inc/Base/DesignController.php:370
+msgid "Font weight"
+msgstr "Graisse de police"
+
+#: inc/Base/DesignController.php:371
+msgid "Text alignment"
+msgstr "Alignement du texte"
+
+msgid "Text horizontal offset (px)"
+msgstr "Décalage horizontal du texte (px)"
+
+msgid "Text vertical offset (px)"
+msgstr "Décalage vertical du texte (px)"
+
+msgid "The text is centered by default (0). Negative moves it left, positive moves it right."
+msgstr "Le texte est centré par défaut (0). Une valeur négative le déplace vers la gauche, positive vers la droite."
+
+msgid "The text is centered by default (0). Negative moves it up, positive moves it down."
+msgstr "Le texte est centré par défaut (0). Une valeur négative le déplace vers le haut, positive vers le bas."
+
+#: inc/Base/DesignController.php:493
+msgid ""
+"Only visible when the badge text wraps onto several lines or has a "
+"constrained width; a single-line badge shrinks to fit its text."
+msgstr ""
+"Visible uniquement quand le texte du badge passe sur plusieurs lignes ou "
+"que sa largeur est contrainte ; un badge sur une ligne se réduit à la "
+"largeur de son texte."
+
+#: inc/Base/DesignController.php:372
+msgid "Mobile font size (px)"
+msgstr "Taille de police mobile (px)"
+
+#: inc/Base/DesignController.php:373
+msgid "Padding top/bottom (px)"
+msgstr "Marge interne haut/bas (px)"
+
+#: inc/Base/DesignController.php:374
+msgid "Padding left/right (px)"
+msgstr "Marge interne gauche/droite (px)"
+
+#: inc/Base/DesignController.php:420
+msgid "Background color"
+msgstr "Couleur de fond"
+
+#: inc/Base/DesignController.php:502
+msgid ""
+"Overrides the background color of every badge type on product cards and the "
+"product page. Leave empty to use the per-type colors below."
+msgstr ""
+"Remplace la couleur de fond de tous les types de badges sur la carte "
+"produit et la fiche produit. Laisser vide pour utiliser les couleurs par "
+"type ci-dessous."
+
+#: inc/Base/DesignController.php:376
+msgid "Text color"
+msgstr "Couleur du texte"
+
+#: inc/Base/DesignController.php:377
+msgid "Border width (px)"
+msgstr "Épaisseur de bordure (px)"
+
+#: inc/Base/DesignController.php:378
+msgid "Border color"
+msgstr "Couleur de bordure"
+
+#: inc/Base/DesignController.php:379
+msgid "Corner radius (px)"
+msgstr "Rayon des coins (px)"
+
+#: inc/Base/DesignController.php:380
+msgid "Custom badge image"
+msgstr "Image de badge personnalisée"
+
+#: inc/Base/DesignController.php:381
+msgid "Image height (px)"
+msgstr "Hauteur de l'image (px)"
+
+#: inc/Base/DesignController.php:382
+msgid "Image only (hide text)"
+msgstr "Image seule (masquer le texte)"
+
+#: inc/Base/DesignController.php:383
+msgid "Icon"
+msgstr "Icône"
+
+#: inc/Base/DesignController.php:384
+msgid "Icon size (px)"
+msgstr "Taille de l'icône (px)"
+
+#: inc/Base/DesignController.php:385
+msgid "Icon only (hide text)"
+msgstr "Icône seule (masquer le texte)"
+
+msgid "Badge image"
+msgstr "Image du badge"
+
+msgid "Custom image drawn on the badge. Turn on the option below to display the image as the whole badge, without background, border, padding or text."
+msgstr "Image personnalisée affichée sur le badge. Activez l'option ci-dessous pour afficher l'image comme badge entier, sans fond, bordure, marge interne ni texte."
+
+msgid "Use image as the badge"
+msgstr "Utiliser l'image comme badge"
+
+msgid "Removes the background, border, padding and text so the image alone is the badge."
+msgstr "Supprime le fond, la bordure, la marge interne et le texte pour que l'image seule soit le badge."
+
+msgid "Badge icon"
+msgstr "Icône du badge"
+
+msgid "Small inline glyph shown before the badge text."
+msgstr "Petit glyphe en ligne affiché avant le texte du badge."
+
+msgid "Small inline icon shown before the badge text: a built-in glyph or, if you upload one, a custom icon image. Recommended format for a custom icon: SVG (built-in only) or PNG/WebP with transparency, square, 128 x 128 px, optimized under 20 KB."
+msgstr "Petite icône en ligne affichée avant le texte du badge : un glyphe intégré ou, si vous en téléversez une, une image d'icône personnalisée. Format recommandé pour une icône personnalisée : SVG (intégré uniquement) ou PNG/WebP avec transparence, carrée, 128 x 128 px, optimisé sous 20 Ko."
+
+msgid "Badge background image"
+msgstr "Image de fond du badge"
+
+msgid "Decorate the badge with a built-in theme or your own picture. A custom background image wins over the theme. Recommended format: SVG or WebP, otherwise PNG; landscape ratio around 3:1 (for example 300 x 100 px), optimized under 30 KB."
+msgstr "Décorez le badge avec un thème intégré ou votre propre image. Une image de fond personnalisée prime sur le thème. Format recommandé : SVG ou WebP, sinon PNG ; ratio paysage d'environ 3:1 (par exemple 300 x 100 px), optimisé sous 30 Ko."
+
+msgid "Background theme"
+msgstr "Thème de fond"
+
+msgid "Background image"
+msgstr "Image de fond"
+
+msgid "Custom background image"
+msgstr "Image de fond personnalisée"
+
+msgid "Custom icon (image)"
+msgstr "Icône personnalisée (image)"
+
+msgid "Custom icon image"
+msgstr "Icône personnalisée (image)"
+
+msgid "None (standard text badge)"
+msgstr "Aucune (Badge texte standard)"
+
+msgid "Christmas"
+msgstr "Noël"
+
+msgid "Easter"
+msgstr "Pâques"
+
+msgid "Party"
+msgstr "Fête"
+
+msgid "Halloween"
+msgstr "Halloween"
+
+msgid "Classic promo"
+msgstr "Promo classique"
+
+msgid "Sale"
+msgstr "Promo"
+
+msgid "50 percent off"
+msgstr "50 % de réduction"
+
+msgid "Best offer"
+msgstr "Meilleure offre"
+
+msgid "Best"
+msgstr "Meilleur"
+
+msgid "Hot"
+msgstr "Tendance"
+
+msgid "Special"
+msgstr "Spécial"
+
+msgid "Decorative picture drawn behind the badge text. Pick a built-in theme or upload your own image; a custom image wins over the theme and is never cropped (it is stretched to fit the badge)."
+msgstr "Image décorative affichée derrière le texte du badge. Choisissez un thème intégré ou téléversez votre propre image ; une image personnalisée prime sur le thème et n'est jamais rognée (elle est étirée pour remplir le badge)."
+
+msgid "Small inline icon shown before the badge text. Use a built-in icon or upload your own image (the custom image replaces the built-in icon)."
+msgstr "Petite icône en ligne affichée avant le texte du badge. Utilisez une icône intégrée ou téléversez votre propre image (l'image personnalisée remplace l'icône intégrée)."
+
+msgid "Badge image (optional)"
+msgstr "Image du badge (optionnel)"
+
+msgid "Separate from the background above: this picture is shown inside the badge, or replaces the whole badge when \"Use image as the badge\" is enabled."
+msgstr "Différente du fond ci-dessus : cette image est affichée dans le badge, ou remplace tout le badge lorsque « Utiliser l'image comme badge » est activé."
+
+msgid "Recommended format: SVG or WebP, otherwise PNG; landscape ratio around 3:1 (for example 300 x 100 px), optimized under 30 KB. Uploaded images are not cropped."
+msgstr "Format recommandé : SVG ou WebP, sinon PNG ; ratio paysage d'environ 3:1 (par exemple 300 x 100 px), optimisé sous 30 Ko. Les images téléversées ne sont pas rognées."
+
+msgid "Built-in background"
+msgstr "Fond intégré"
+
+msgid "Wins over the built-in background and is not cropped."
+msgstr "Prime sur le fond intégré et n'est pas rognée."
+
+msgid "Custom icon format: PNG or WebP with transparency, square, 128 x 128 px, optimized under 20 KB. SVG is reserved for the built-in icons."
+msgstr "Format de l'icône personnalisée : PNG ou WebP avec transparence, carrée, 128 x 128 px, optimisé sous 20 Ko. Le SVG est réservé aux icônes intégrées."
+
+msgid "Built-in icon"
+msgstr "Icône intégrée"
+
+msgid "Replaces the built-in icon when set."
+msgstr "Remplace l'icône intégrée lorsqu'elle est définie."
+
+msgid "Give the badge a visual: pick a built-in image (theme) or upload your own. The custom image wins over the built-in one; enable \"Use image as the badge\" to replace the whole badge."
+msgstr "Donnez un visuel au badge : choisissez une image intégrée (thème) ou téléversez la vôtre. L'image personnalisée prime sur l'image intégrée ; activez « Utiliser l'image comme badge » pour remplacer tout le badge."
+
+msgid "Recommended format: SVG or WebP, otherwise PNG; landscape ratio around 3:1 (for example 300 x 100 px), optimized under 30 KB. An uploaded image is never cropped."
+msgstr "Format recommandé : SVG ou WebP, sinon PNG ; ratio paysage d'environ 3:1 (par exemple 300 x 100 px), optimisé sous 30 Ko. Une image téléversée n'est jamais rognée."
+
+msgid "Preset template"
+msgstr "Modèle prédéfini"
+
+msgid "Predefined decorative image drawn behind the badge text."
+msgstr "Image décorative prédéfinie affichée derrière le texte du badge."
+
+msgid "Your custom visual (PNG / SVG)"
+msgstr "Votre visuel personnalisé (PNG / SVG)"
+
+msgid "Wins over the built-in image. Shown inside the badge, or as the whole badge with the option below."
+msgstr "Prime sur l'image intégrée. Affichée dans le badge, ou comme badge entier avec l'option ci-dessous."
+
+msgid "Default border and corner radius applied to every badge type."
+msgstr "Bordure et rayon des coins par défaut appliqués à tous les types de badges."
+
+
+#: inc/Base/DesignController.php:387
+msgid "Horizontal offset (px)"
+msgstr "Décalage horizontal (px)"
+
+#: inc/Base/DesignController.php:388
+msgid "Vertical offset (px)"
+msgstr "Décalage vertical (px)"
+
+#: inc/Base/DesignController.php:389
+msgid "Mobile horizontal offset (px)"
+msgstr "Décalage horizontal mobile (px)"
+
+#: inc/Base/DesignController.php:390
+msgid "Mobile vertical offset (px)"
+msgstr "Décalage vertical mobile (px)"
+
+#: inc/Base/DesignController.php:442
+msgid "%s color"
+msgstr "Couleur : %s"
+
+#: inc/Base/DesignController.php:464
+msgid "Select image"
+msgstr "Sélectionner une image"
+
+#: inc/Base/DesignController.php:465
+#: inc/Base/Enqueue.php:60
+msgid "Remove"
+msgstr "Retirer"
+
+#: templates/rules.php:48
+msgid "Remove %s"
+msgstr "Retirer %s"
+
+#: inc/Base/Enqueue.php:59
+msgid "No categories found."
+msgstr "Aucune catégorie trouvée."
+
+#: inc/Pages/RulesController.php:44
+msgid "You are not allowed to search categories."
+msgstr "Vous n'êtes pas autorisé à rechercher des catégories."
+
+#: inc/Base/DesignController.php:476
+msgid "Left"
+msgstr "Gauche"
+
+#: inc/Base/DesignController.php:476
+msgid "Center"
+msgstr "Centre"
+
+#: inc/Base/DesignController.php:476
+msgid "Right"
+msgstr "Droite"
+
+#: inc/Base/DesignController.php:479
+msgid "Top left"
+msgstr "En haut à gauche"
+
+#: inc/Base/DesignController.php:480
+msgid "Top right"
+msgstr "En haut à droite"
+
+#: inc/Base/DesignController.php:481
+msgid "Bottom left"
+msgstr "En bas à gauche"
+
+#: inc/Base/DesignController.php:482
+msgid "Bottom right"
+msgstr "En bas à droite"
+
+#: inc/Base/SettingsLinks.php:20
+#: inc/Base/Welcome.php:78
+msgid "Settings"
+msgstr "Réglages"
+
+#: inc/Base/Welcome.php:37
+msgid "Welcome to BadgeFable"
+msgstr "Bienvenue dans BadgeFable"
+
+#: inc/Base/Welcome.php:38
+msgid "Welcome"
+msgstr "Bienvenue"
+
+#: inc/Base/Welcome.php:75
+#: templates/welcome.php:5
+msgid "Welcome to BadgeFable!"
+msgstr "Bienvenue dans BadgeFable !"
+
+#: inc/Base/Welcome.php:76
+msgid "Get started in 3 steps or jump straight to the settings."
+msgstr "Démarrez en 3 étapes ou accédez directement aux réglages."
+
+#: inc/Base/Welcome.php:77
+msgid "Open the Welcome screen"
+msgstr "Ouvrir l'écran de bienvenue"
+
+#: inc/Base/Welcome.php:95
+msgid "You are not allowed to do this."
+msgstr "Vous n'êtes pas autorisé à effectuer cette action."
+
+#: inc/Pages/Dashboard.php:41
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+#: inc/Pages/Dashboard.php:48
+#: inc/Pages/Dashboard.php:49
+#: templates/admin.php:69
+#: templates/admin.php:137
+msgid "BadgeFable"
+msgstr "BadgeFable"
+
+#: inc/Pages/Dashboard.php:92
+msgid "Display badges on WooCommerce products."
+msgstr "Afficher les badges sur les produits WooCommerce."
+
+#: inc/Pages/RulesController.php:121
+msgid "Untitled rule"
+msgstr "Règle sans titre"
+
+#: inc/Pages/RulesController.php:183
+msgid "You are not allowed to manage BadgeFable rules."
+msgstr "Vous n'êtes pas autorisé à gérer les règles BadgeFable."
+
+#: inc/Pages/RulesController.php:189
+msgid "BadgeFable Pro is required to manage automatic rules."
+msgstr "BadgeFable Pro est requis pour gérer les règles automatiques."
+
+#: templates/admin.php:26
+msgid "Built-in badges (Sale, New, Featured, Best Seller)"
+msgstr "Badges intégrés (Promotion, Nouveau, En vedette, Meilleure vente)"
+
+#: templates/admin.php:27
+msgid "Custom badge"
+msgstr "Badge personnalisé"
+
+#: templates/admin.php:28
+msgid "Shop and product page display"
+msgstr "Affichage boutique et fiche produit"
+
+#: templates/admin.php:29
+msgid "Predefined responsive styles"
+msgstr "Styles responsives prédéfinis"
+
+#: templates/admin.php:30
+#: templates/admin.php:60
+#: templates/rules.php:254
+msgid "Automatic rules"
+msgstr "Règles automatiques"
+
+#: templates/admin.php:31
+msgid "Date, stock, price and category conditions"
+msgstr "Conditions de date, stock, prix et catégorie"
+
+#: templates/admin.php:32
+msgid "AND / OR logic"
+msgstr "Logique ET / OU"
+
+#: templates/admin.php:33
+msgid "Schedule start / end"
+msgstr "Planification début / fin"
+
+#: templates/admin.php:34
+msgid "Exclusions and priorities"
+msgstr "Exclusions et priorités"
+
+#: templates/admin.php:35
+msgid "Multiple badges & priorities"
+msgstr "Badges multiples et priorités"
+
+#: templates/admin.php:36
+msgid "Badge limit per product"
+msgstr "Limite de badges par produit"
+
+#: templates/admin.php:37
+msgid "Custom colors, border and radius"
+msgstr "Couleurs, bordure et rayon personnalisés"
+
+#: templates/admin.php:38
+msgid "Custom image and icons"
+msgstr "Image et icônes personnalisées"
+
+#: templates/admin.php:39
+msgid "Advanced positioning (corners, offsets, mobile)"
+msgstr "Positionnement avancé (coins, décalages, mobile)"
+
+#: templates/admin.php:40
+msgid "Variable products (live per-variation badge)"
+msgstr "Produits variables (badge live par variation)"
+
+#: templates/admin.php:45
+msgid "Yes"
+msgstr "Oui"
+
+#: templates/admin.php:46
+msgid "No"
+msgstr "Non"
+
+#: templates/admin.php:47
+msgid "Limited"
+msgstr "Limité"
+
+#: templates/admin.php:48
+msgid "Advanced"
+msgstr "Avancé"
+
+#: templates/admin.php:60
+msgid "Date, stock, price and category conditions with AND/OR logic."
+msgstr "Conditions de date, stock, prix et catégorie avec logique ET/OU."
+
+#: templates/admin.php:61
+msgid "Low stock & sales"
+msgstr "Stock faible et promotions"
+
+#: templates/admin.php:61
+msgid "Badge low stock, discounts and featured products automatically."
+msgstr ""
+"Badgez automatiquement le stock faible, les remises et les produits en "
+"vedette."
+
+#: templates/admin.php:62
+msgid "Multiple badges"
+msgstr "Badges multiples"
+
+#: templates/admin.php:62
+msgid "Display several badges with visual order, priority and deduplication."
+msgstr "Affichez plusieurs badges avec ordre visuel, priorité et dédoublonnage."
+
+#: templates/admin.php:63
+msgid "Scheduling"
+msgstr "Planification"
+
+#: templates/admin.php:63
+msgid "Start and end dates in the site timezone."
+msgstr "Dates de début et de fin dans le fuseau horaire du site."
+
+#: templates/admin.php:64
+msgid "Design & position"
+msgstr "Design et position"
+
+#: templates/admin.php:64
+msgid "Colors, border, radius, image, icons, four corners and mobile offsets."
+msgstr "Couleurs, bordure, rayon, image, icônes, quatre coins et décalages mobiles."
+
+#: templates/admin.php:65
+msgid "Variable products"
+msgstr "Produits variables"
+
+#: templates/admin.php:65
+msgid "Live badge per variation on the single product page."
+msgstr "Badge live par variation sur la fiche produit."
+
+#: templates/admin.php:83
+msgid "BadgeFable Pro"
+msgstr "BadgeFable Pro"
+
+#: templates/admin.php:84
+msgid "Unlock automatic rules, scheduling and advanced styling."
+msgstr "Débloquez les règles automatiques, la planification et le style avancé."
+
+#: templates/admin.php:86
+#: templates/admin.php:113
+#: templates/admin.php:161
+msgid "Go Pro"
+msgstr "Passer à Pro"
+
+#: templates/admin.php:87
+#: templates/admin.php:215
+msgid "View Pro demo"
+msgstr "Voir la démo Pro"
+
+#: templates/admin.php:222
+msgid "General Settings"
+msgstr "Paramètres généraux"
+
+#: templates/admin.php:93
+msgid "Settings"
+msgstr "Réglages"
+
+#: templates/admin.php:103
+msgid "Automatic Rules"
+msgstr "Règles automatiques"
+
+#: templates/admin.php:109
+#: templates/admin.php:136
+msgid "About"
+msgstr "À propos"
+
+#: templates/admin.php:137
+msgid "highlights WooCommerce products with smart visual badges."
+msgstr "met en valeur les produits WooCommerce avec des badges visuels intelligents."
+
+#: templates/admin.php:139
+msgid ""
+"Pro: automatic rules, scheduling, multiple badges and advanced styling are "
+"unlocked."
+msgstr ""
+"Pro : règles automatiques, planification, badges multiples et style avancé "
+"débloqués."
+
+#: templates/admin.php:140
+msgid "Pro Features"
+msgstr "Fonctionnalités Pro"
+
+#: templates/admin.php:151
+msgid ""
+"Free: manual Sale, New, Featured, Best Seller and custom badges on shop "
+"loops and single product pages."
+msgstr ""
+"Free : badges manuels Promotion, Nouveau, En vedette, Meilleure vente et "
+"personnalisés sur les listes de la boutique et les fiches produit."
+
+#: templates/admin.php:152
+msgid ""
+"Upgrade to Pro to automate badges, display several at once and customise "
+"their design and position."
+msgstr ""
+"Passez à Pro pour automatiser les badges, en afficher plusieurs à la fois "
+"et personnaliser leur design et leur position."
+
+#: templates/admin.php:162
+msgid ""
+"BadgeFable Pro adds automatic rules, scheduling, multiple badges and advanced "
+"styling."
+msgstr ""
+"BadgeFable Pro ajoute les règles automatiques, la planification, les badges "
+"multiples et le style avancé."
+
+#: templates/admin.php:167
+msgid "Feature"
+msgstr "Fonctionnalité"
+
+#: templates/admin.php:168
+msgid "Free"
+msgstr "Gratuit"
+
+#: templates/admin.php:169
+msgid "Pro"
+msgstr "Pro"
+
+#: templates/admin.php:183
+msgid "Why upgrade?"
+msgstr "Pourquoi passer à Pro ?"
+
+#: templates/admin.php:187
+msgid "Save time"
+msgstr "Gagnez du temps"
+
+#: templates/admin.php:188
+msgid "Set rules once and let BadgeFable badge your catalog automatically."
+msgstr ""
+"Configurez les règles une fois et laissez BadgeFable badger votre catalogue "
+"automatiquement."
+
+#: templates/admin.php:192
+msgid "Stand out"
+msgstr "Démarquez-vous"
+
+#: templates/admin.php:193
+msgid ""
+"Highlight promotions, low stock and premium picks without editing each "
+"product."
+msgstr ""
+"Mettez en avant les promotions, le stock faible et les produits premium "
+"sans modifier chaque produit."
+
+#: templates/admin.php:197
+msgid "Full control"
+msgstr "Contrôle total"
+
+#: templates/admin.php:198
+msgid "Multiple badges, priorities, design and position on every storefront."
+msgstr "Badges multiples, priorités, design et position sur toute la boutique."
+
+#: templates/admin.php:204
+msgid "Zero-effort upgrade"
+msgstr "Mise à niveau sans effort"
+
+#: templates/admin.php:205
+msgid "Same settings and badges after switching to Pro, no re-editing."
+msgstr "Mêmes réglages et badges après le passage à Pro, sans rien reconfigurer."
+
+#: templates/admin.php:208
+msgid "Priority support included"
+msgstr "Support prioritaire inclus"
+
+#: templates/admin.php:209
+msgid "Get fast help to configure rules and design without technical roadblocks."
+msgstr ""
+"Obtenez une aide rapide pour configurer les règles et le design sans "
+"blocage technique."
+
+#: templates/admin.php:214
+msgid "Go Pro now"
+msgstr "Passer à Pro maintenant"
+
+#: templates/admin.php:223
+msgid ""
+"Enable or disable BadgeFable features globally. Badge choices made per product "
+"are saved on the product and are never affected by this page."
+msgstr ""
+"Activez ou désactivez les fonctionnalités BadgeFable globalement. Les choix de "
+"badges faits par produit sont enregistrés sur le produit et ne sont jamais "
+"affectés par cette page."
+
+#: templates/rules.php:90
+msgid "— Select —"
+msgstr "— Sélectionner —"
+
+#: templates/rules.php:91
+msgid "Publication date"
+msgstr "Date de publication"
+
+#: templates/rules.php:92
+msgid "Stock level"
+msgstr "Niveau de stock"
+
+#: templates/rules.php:93
+#: templates/rules.php:509
+msgid "Price"
+msgstr "Prix"
+
+#: templates/rules.php:94
+#: templates/rules.php:442
+msgid "On sale"
+msgstr "En promotion"
+
+#: templates/rules.php:95
+msgid "Discount %"
+msgstr "Remise %"
+
+#: templates/rules.php:96
+msgid "Discount amount"
+msgstr "Montant de la remise"
+
+#: templates/rules.php:97
+msgid "Category"
+msgstr "Catégorie"
+
+#: templates/rules.php:98
+msgid "Stock status"
+msgstr "État du stock"
+
+#: templates/rules.php:99
+msgid "Featured product"
+msgstr "Produit en vedette"
+
+#: templates/rules.php:104
+msgid "Pick a condition, then a comparison and a value."
+msgstr "Choisissez une condition, puis une comparaison et une valeur."
+
+#: templates/rules.php:114
+msgid "Product age in days. Value 30 = published in the last 30 days."
+msgstr "Âge du produit en jours. Valeur 30 = publié ces 30 derniers jours."
+
+#: templates/rules.php:115
+msgid "days"
+msgstr "jours"
+
+#: templates/rules.php:124
+msgid ""
+"Units left. Value 5 = 5 units or fewer. Variable products: Auto, Total, "
+"Parent only, Minimum or Maximum variation."
+msgstr ""
+"Unités restantes. Valeur 5 = 5 unités ou moins. Produits variables : Auto, "
+"Total, Parent uniquement, Variation minimale ou maximale."
+
+#: templates/rules.php:125
+msgid "units"
+msgstr "unités"
+
+#: templates/rules.php:134
+msgid "Shop price. Value 200 with Greater than = above 200."
+msgstr "Prix boutique. Valeur 200 avec Supérieur à = au-dessus de 200."
+
+#: templates/rules.php:144
+msgid "Has a sale price. Value and operator are ignored."
+msgstr "A un prix promotionnel. La valeur et l'opérateur sont ignorés."
+
+#: templates/rules.php:154
+msgid "Percent off. Value 20 = 20% off or more."
+msgstr "Pourcentage de remise. Valeur 20 = 20 % de remise ou plus."
+
+#: templates/rules.php:164
+msgid "Amount off in shop currency. Value 50 = 50 off or more."
+msgstr ""
+"Montant de remise dans la devise de la boutique. Valeur 50 = 50 de remise "
+"ou plus."
+
+#: templates/rules.php:180
+msgid "Search and select one or more categories. In matches, Not in excludes."
+msgstr ""
+"Recherchez et sélectionnez une ou plusieurs catégories. « Dans » "
+"correspond, « Pas dans » exclut."
+
+#: templates/rules.php:182
+#: templates/rules.php:45
+msgid "Search categories…"
+msgstr "Rechercher des catégories…"
+
+#: templates/rules.php:184
+msgid "instock, outofstock or onbackorder. Operator ignored."
+msgstr "instock, outofstock ou onbackorder. Opérateur ignoré."
+
+#: templates/rules.php:194
+msgid "Marked as Featured. Value and operator are ignored."
+msgstr "Marqué comme en vedette. La valeur et l'opérateur sont ignorés."
+
+#: templates/rules.php:207
+msgid "Less than (<)"
+msgstr "Inférieur à (<)"
+
+#: templates/rules.php:211
+msgid "Less or equal (<=)"
+msgstr "Inférieur ou égal (<=)"
+
+#: templates/rules.php:215
+msgid "Greater than (>)"
+msgstr "Supérieur à (>)"
+
+#: templates/rules.php:219
+msgid "Greater or equal (>=)"
+msgstr "Supérieur ou égal (>=)"
+
+#: templates/rules.php:223
+msgid "Between (inclusive)"
+msgstr "Entre (inclus)"
+
+#: templates/rules.php:227
+msgid "In (matches)"
+msgstr "Dans (correspond)"
+
+#: templates/rules.php:231
+msgid "Not in (excludes)"
+msgstr "Pas dans (exclut)"
+
+#: templates/rules.php:242
+msgid "Rule deleted."
+msgstr "Règle supprimée."
+
+#: templates/rules.php:244
+msgid "Badge limit saved."
+msgstr "Limite de badges enregistrée."
+
+#: templates/rules.php:246
+msgid "Rule saved."
+msgstr "Règle enregistrée."
+
+#: templates/rules.php:256
+msgid "Back to rules"
+msgstr "Retour aux règles"
+
+#: templates/rules.php:258
+msgid "Add new rule"
+msgstr "Ajouter une règle"
+
+#: templates/rules.php:266
+msgid "Maximum automatic badges per product"
+msgstr "Nombre maximal de badges automatiques par produit"
+
+#: templates/rules.php:269
+msgid "Save limit"
+msgstr "Enregistrer la limite"
+
+#: templates/rules.php:271
+msgid ""
+"Limits how many automatic badges are displayed on one product, not how many "
+"rules you can save. A product can match several rules: duplicates are "
+"merged, then only the first badges by display order are kept."
+msgstr ""
+"Limite le nombre de badges automatiques affichés sur un produit, et non le "
+"nombre de règles enregistrables. Un produit peut correspondre à plusieurs "
+"règles : les doublons sont fusionnés, puis seuls les premiers badges selon "
+"l'ordre d'affichage sont conservés."
+
+#: templates/rules.php:273
+msgid "0 = unlimited."
+msgstr "0 = illimité."
+
+#: templates/rules.php:278
+msgid "Saved rules"
+msgstr "Règles enregistrées"
+
+#: templates/rules.php:282
+msgid "Rule"
+msgstr "Règle"
+
+#: templates/rules.php:284
+#: templates/rules.php:425
+msgid "Conditions"
+msgstr "Conditions"
+
+#: templates/rules.php:285
+msgid "Priority / Order"
+msgstr "Priorité / Ordre"
+
+#: templates/rules.php:286
+#: templates/rules.php:616
+msgid "Schedule"
+msgstr "Planification"
+
+#: templates/rules.php:287
+#: templates/rules.php:382
+msgid "State"
+msgstr "État"
+
+#: templates/rules.php:288
+msgid "Actions"
+msgstr "Actions"
+
+#: templates/rules.php:294
+msgid "No automatic rule yet. Use Add new rule to create one."
+msgstr ""
+"Aucune règle automatique pour l'instant. Utilisez « Ajouter une règle » "
+"pour en créer une."
+
+#: templates/rules.php:311
+msgid "from %s"
+msgstr "du %s"
+
+#: templates/rules.php:318
+msgid "to %s"
+msgstr "au %s"
+
+#: templates/rules.php:330
+msgid "%1$d condition(s), %2$s"
+msgstr "%1$d condition(s), %2$s"
+
+#: templates/rules.php:340
+msgid "Enabled"
+msgstr "Activée"
+
+#: templates/rules.php:342
+msgid "Disabled"
+msgstr "Désactivée"
+
+#: templates/rules.php:346
+msgid "Edit"
+msgstr "Modifier"
+
+#: templates/rules.php:347
+msgid "Delete this rule?"
+msgstr "Supprimer cette règle ?"
+
+#: templates/rules.php:351
+msgid "Delete"
+msgstr "Supprimer"
+
+#: templates/rules.php:363
+msgid "Edit rule"
+msgstr "Modifier la règle"
+
+#: templates/rules.php:363
+msgid "Add a new rule"
+msgstr "Ajouter une nouvelle règle"
+
+#: templates/rules.php:371
+msgid "Fields marked with * are required."
+msgstr "Les champs marqués d'un * sont obligatoires."
+
+#: templates/rules.php:375
+msgid "Internal name"
+msgstr "Nom interne"
+
+#: templates/rules.php:378
+msgid "Required. Used to identify this rule in the list."
+msgstr "Obligatoire. Sert à identifier cette règle dans la liste."
+
+#: templates/rules.php:386
+msgid "Rule enabled"
+msgstr "Règle activée"
+
+#: templates/rules.php:391
+#: templates/badgefable-metabox.php:37
+msgid "Badge type"
+msgstr "Type de badge"
+
+#: templates/rules.php:398
+msgid "Use Custom text for labels such as LOW STOCK, PREMIUM, ORGANIC or HOT DEAL."
+msgstr ""
+"Utilisez « Texte personnalisé » pour des libellés comme LOW STOCK, PREMIUM, "
+"ORGANIC ou HOT DEAL."
+
+#: templates/rules.php:402
+msgid "Badge text"
+msgstr "Texte du badge"
+
+msgid "Required for Custom text: this becomes the badge label and appears in Settings → Custom text styles. Maximum 40 characters."
+msgstr "Obligatoire pour « Texte personnalisé » : ce texte devient le libellé du badge et apparaît dans Réglages → Styles des textes personnalisés. 40 caractères maximum."
+
+msgid "Rule saved, but its Custom text is empty: this rule will not display a badge and no custom text will appear in Settings → Custom text styles. Edit the rule and fill “Badge text”."
+msgstr "Règle enregistrée, mais son texte personnalisé est vide : cette règle n'affichera aucun badge et aucun texte n'apparaîtra dans Réglages → Styles des textes personnalisés. Modifiez la règle et renseignez « Texte du badge »."
+
+#: templates/rules.php:405
+msgid "Optional. Empty uses the default label (SALE, NEW…). Maximum 40 characters."
+msgstr "Facultatif. Vide = libellé par défaut (SALE, NEW…). 40 caractères maximum."
+
+#: templates/rules.php:409
+msgid "Logic"
+msgstr "Logique"
+
+#: templates/rules.php:411
+msgid "All conditions (AND)"
+msgstr "Toutes les conditions (ET)"
+
+#: templates/rules.php:412
+msgid "At least one condition (OR)"
+msgstr "Au moins une condition (OU)"
+
+#: templates/rules.php:416
+msgid "Priority / display order"
+msgstr "Priorité / ordre d'affichage"
+
+#: templates/rules.php:418
+msgid "Priority"
+msgstr "Priorité"
+
+#: templates/rules.php:419
+msgid "Display order"
+msgstr "Ordre d'affichage"
+
+#: templates/rules.php:420
+msgid "Highest priority wins conflicts. Lowest order displays first."
+msgstr ""
+"La priorité la plus haute gagne les conflits. L'ordre le plus bas s'affiche "
+"en premier."
+
+#: templates/rules.php:427
+msgid "How conditions work"
+msgstr "Comment fonctionnent les conditions"
+
+#: templates/rules.php:429
+msgid ""
+"What to test: pick the product information (publication date, stock, price, "
+"category…)."
+msgstr ""
+"Quoi tester : choisissez l'information produit (date de publication, stock, "
+"prix, catégorie…)."
+
+#: templates/rules.php:430
+msgid ""
+"Which value: for dates, prices and stock, choose what to read. Leave "
+"Default for other conditions."
+msgstr ""
+"Quelle valeur : pour les dates, prix et stock, choisissez quoi lire. "
+"Laissez « Par défaut » pour les autres conditions."
+
+#: templates/rules.php:431
+msgid "Comparison: choose the operator. Between only works with Price."
+msgstr ""
+"Comparaison : choisissez l'opérateur. « Entre » ne fonctionne qu'avec le "
+"prix."
+
+#: templates/rules.php:432
+msgid ""
+"Value: enter a number (days, units, amount) or category IDs. Value 2 is "
+"only used with Between."
+msgstr ""
+"Valeur : saisissez un nombre (jours, unités, montant) ou des IDs de "
+"catégories. La valeur 2 n'est utilisée qu'avec « Entre »."
+
+#: templates/rules.php:433
+msgid ""
+"Extra filters: optional restrictions shown only for stock and category "
+"conditions."
+msgstr ""
+"Filtres supplémentaires : restrictions facultatives affichées uniquement "
+"pour les conditions de stock et de catégorie."
+
+#: templates/rules.php:435
+msgid ""
+"Example: to badge products published in the last 30 days, choose "
+"Publication date + Published date + Less or equal + value 30."
+msgstr ""
+"Exemple : pour badger les produits publiés ces 30 derniers jours, "
+"choisissez Date de publication + Date de publication + Inférieur ou égal + "
+"valeur 30."
+
+#: templates/rules.php:438
+msgid "Quick start:"
+msgstr "Démarrage rapide :"
+
+#: templates/rules.php:439
+msgid "New product (last 30 days)"
+msgstr "Nouveau produit (30 derniers jours)"
+
+#: templates/rules.php:440
+msgid "Low stock (5 or fewer)"
+msgstr "Stock faible (5 ou moins)"
+
+#: templates/rules.php:441
+msgid "Premium price (over 200)"
+msgstr "Prix premium (plus de 200)"
+
+#: templates/rules.php:443
+msgid "Discount (20% or more)"
+msgstr "Remise (20 % ou plus)"
+
+#: templates/rules.php:444
+msgid "Category (by ID)"
+msgstr "Catégorie (par ID)"
+
+#: templates/rules.php:459
+msgid "Condition"
+msgstr "Condition"
+
+#: templates/rules.php:460
+msgid "Source"
+msgstr "Source"
+
+#: templates/rules.php:461
+msgid "Operator"
+msgstr "Opérateur"
+
+#: templates/rules.php:462
+msgid "Value"
+msgstr "Valeur"
+
+#: templates/rules.php:463
+msgid "Value 2"
+msgstr "Valeur 2"
+
+#: templates/rules.php:464
+msgid "Options"
+msgstr "Options"
+
+#: templates/rules.php:503
+msgid "Default"
+msgstr "Par défaut"
+
+#: templates/rules.php:504
+msgid "Date"
+msgstr "Date"
+
+#: templates/rules.php:505
+msgid "Published date"
+msgstr "Date de publication"
+
+#: templates/rules.php:506
+msgid "Modified date"
+msgstr "Date de modification"
+
+#: templates/rules.php:510
+msgid "Active price"
+msgstr "Prix actif"
+
+#: templates/rules.php:511
+msgid "Regular price"
+msgstr "Prix normal"
+
+#: templates/rules.php:512
+msgid "Sale price"
+msgstr "Prix promotionnel"
+
+#: templates/rules.php:513
+msgid "Min variation"
+msgstr "Variation min"
+
+#: templates/rules.php:514
+msgid "Max variation"
+msgstr "Variation max"
+
+#: templates/rules.php:516
+msgid "Stock"
+msgstr "Stock"
+
+#: templates/rules.php:517
+msgid "Auto"
+msgstr "Auto"
+
+#: templates/rules.php:518
+msgid "Total"
+msgstr "Total"
+
+#: templates/rules.php:519
+msgid "Parent only"
+msgstr "Parent uniquement"
+
+#: templates/rules.php:520
+msgid "Minimum variation"
+msgstr "Variation minimale"
+
+#: templates/rules.php:521
+msgid "Maximum variation"
+msgstr "Variation maximale"
+
+#: templates/rules.php:547
+msgid "Only with Between"
+msgstr "Uniquement avec « Entre »"
+
+#: templates/rules.php:550
+msgid "Managed stock only"
+msgstr "Stock géré uniquement"
+
+#: templates/rules.php:551
+msgid "Exclude out of stock"
+msgstr "Exclure les ruptures de stock"
+
+#: templates/rules.php:552
+msgid "Include subcategories"
+msgstr "Inclure les sous-catégories"
+
+#: templates/rules.php:554
+msgid "Remove condition (applied when you update the rule)"
+msgstr "Supprimer la condition (appliqué lors de la mise à jour de la règle)"
+
+#: templates/rules.php:554
+msgid "Remove condition"
+msgstr "Supprimer la condition"
+
+#: templates/rules.php:565
+msgid "Add condition"
+msgstr "Ajouter une condition"
+
+#: templates/rules.php:567
+msgid "Removing a saved condition takes effect after you click Update rule."
+msgstr ""
+"La suppression d'une condition enregistrée prend effet après un clic sur « "
+"Mettre à jour la règle »."
+
+#: templates/rules.php:574
+msgid "Remove this saved condition? Click Update rule to apply the change."
+msgstr ""
+"Supprimer cette condition enregistrée ? Cliquez sur « Mettre à jour la "
+"règle » pour appliquer."
+
+#: templates/rules.php:575
+msgid "Condition removed. Click Update rule to save the change."
+msgstr ""
+"Condition supprimée. Cliquez sur « Mettre à jour la règle » pour "
+"enregistrer."
+
+#: templates/rules.php:576
+msgid ""
+"No conditions left. Saved as is, this rule would apply to all targeted "
+"products. Add a condition or disable the rule."
+msgstr ""
+"Aucune condition restante. Enregistrée telle quelle, cette règle "
+"s'appliquerait à tous les produits ciblés. Ajoutez une condition ou "
+"désactivez la règle."
+
+#: templates/rules.php:579
+msgid "Targeting"
+msgstr "Ciblage"
+
+#: templates/rules.php:580
+msgid ""
+"Leave everything empty to apply this rule to the whole catalog. Exclusions "
+"always win over inclusions. Category and product inclusions are combined "
+"with OR."
+msgstr ""
+"Laissez tout vide pour appliquer cette règle à tout le catalogue. Les "
+"exclusions l'emportent toujours sur les inclusions. Les inclusions de "
+"catégories et de produits sont combinées avec OU."
+
+#: templates/rules.php:581
+msgid "Targeting is combined with the conditions above: a product must match both."
+msgstr ""
+"Le ciblage est combiné avec les conditions ci-dessus : un produit doit "
+"correspondre aux deux."
+
+#: templates/rules.php:583
+msgid "Include categories"
+msgstr "Inclure des catégories"
+
+#: templates/rules.php:593
+msgid "Exclude categories"
+msgstr "Exclure des catégories"
+
+#: templates/rules.php:600
+msgid "Include subcategories when matching included categories"
+msgstr ""
+"Inclure les sous-catégories lors de la correspondance des catégories "
+"incluses"
+
+#: templates/rules.php:604
+msgid "Include product IDs"
+msgstr "Inclure des IDs de produits"
+
+#: templates/rules.php:607
+msgid "Comma-separated. Product and category inclusions are combined with OR."
+msgstr ""
+"Séparés par des virgules. Les inclusions de produits et de catégories sont "
+"combinées avec OU."
+
+#: templates/rules.php:611
+msgid "Exclude product IDs"
+msgstr "Exclure des IDs de produits"
+
+#: templates/rules.php:619
+msgid "Start"
+msgstr "Début"
+
+#: templates/rules.php:623
+msgid "End"
+msgstr "Fin"
+
+#: templates/rules.php:626
+msgid "Site timezone. Leave empty for no start/end limit."
+msgstr "Fuseau horaire du site. Laissez vide pour aucune limite de début/fin."
+
+#: templates/rules.php:608
+msgid "Site time now: %1$s (%2$s). Enter the dates below in this timezone."
+msgstr "Heure du site actuelle : %1$s (%2$s). Saisissez les dates ci-dessous dans ce fuseau horaire."
+
+#: templates/rules.php:612
+msgid "Enter the dates below in the site timezone."
+msgstr "Saisissez les dates ci-dessous dans le fuseau horaire du site."
+
+#: templates/rules.php:631
+msgid "Update rule"
+msgstr "Mettre à jour la règle"
+
+#: templates/rules.php:631
+msgid "Create rule"
+msgstr "Créer la règle"
+
+#: templates/badgefable-metabox.php:32
+msgid "Enable a badge for this product"
+msgstr "Activer un badge pour ce produit"
+
+#: templates/badgefable-metabox.php:53
+msgid ""
+"SALE only appears while WooCommerce marks the product as on sale. NEW, "
+"FEATURED and BEST SELLER are manual."
+msgstr ""
+"SALE n'apparaît que tant que WooCommerce marque le produit en promotion. "
+"NEW, FEATURED et BEST SELLER sont manuels."
+
+#: templates/badgefable-metabox.php:58
+msgid "No badge displayed."
+msgstr "Aucun badge affiché."
+
+#: templates/badgefable-metabox.php:63
+msgid "Badges are disabled globally: this badge will not display on the storefront."
+msgstr ""
+"Les badges sont désactivés globalement : ce badge ne s'affichera pas sur la "
+"boutique."
+
+#: templates/badgefable-metabox.php:64
+#: templates/badgefable-metabox.php:68
+msgid "Open BadgeFable settings"
+msgstr "Ouvrir les réglages BadgeFable"
+
+#: templates/welcome.php:6
+msgid "Highlight your WooCommerce products with smart badges in 3 steps:"
+msgstr ""
+"Mettez en valeur vos produits WooCommerce avec des badges intelligents en 3 "
+"étapes :"
+
+#: templates/welcome.php:8
+msgid "Keep WooCommerce active."
+msgstr "Gardez WooCommerce actif."
+
+#: templates/welcome.php:9
+msgid "Edit a product and enable a BadgeFable badge."
+msgstr "Modifiez un produit et activez un badge BadgeFable."
+
+#: templates/welcome.php:10
+msgid "Check the badge on the shop loop and the single product page."
+msgstr "Vérifiez le badge dans la liste de la boutique et sur la fiche produit."
+
+#: templates/welcome.php:12
+msgid "Open Settings"
+msgstr "Ouvrir les réglages"
+
+msgid "Show %1$s on %2$s. Trigger: %3$s."
+msgstr "Afficher %1$s sur %2$s. Déclencheur : %3$s."
+
+msgid "products in %1$s"
+msgstr "les produits dans %1$s"
+
+msgid "product IDs %1$s"
+msgstr "les IDs de produits %1$s"
+
+msgid "Excluded: %1$s."
+msgstr "Exclus : %1$s."
+
+msgid "the whole catalog"
+msgstr "tout le catalogue"
+
+msgid "no condition (all targeted products)"
+msgstr "aucune condition (tous les produits ciblés)"
+
+msgid "at least one of: %1$s"
+msgstr "au moins une des conditions suivantes : %1$s"
+
+msgid " and "
+msgstr " et "
+
+msgid " or "
+msgstr " ou "
+
+msgid ""
+"Two different category filters are active: products must match both the "
+"Category condition and the product scope. If the scope should be enough, "
+"remove the Category condition or use the same categories in both."
+msgstr ""
+"Deux filtres catégorie différents sont actifs : les produits doivent "
+"correspondre à la fois à la condition Category et au périmètre "
+"d'application. Si le périmètre doit suffire, supprimez la condition "
+"Category ou utilisez les mêmes catégories dans les deux champs."
+
+msgid ""
+"The same categories are used in the Category condition and in the product "
+"scope. The scope is redundant here; you can remove one of them."
+msgstr ""
+"Les mêmes catégories sont utilisées dans la condition Category et dans le "
+"périmètre d'application. Le périmètre est redondant ici ; vous pouvez en "
+"supprimer un."
+
+msgid "Trigger conditions"
+msgstr "Conditions de déclenchement"
+
+msgid "The badge is shown when these conditions match."
+msgstr "Le badge s'affiche lorsque ces conditions sont remplies."
+
+msgid "Product scope"
+msgstr "Périmètre d'application"
+
+msgid ""
+"This is a scope, not a trigger: the trigger conditions above must also "
+"match. The scope always applies, even with OR logic."
+msgstr ""
+"Ceci est un périmètre, pas un déclencheur : les conditions de déclenchement "
+"ci-dessus doivent aussi être remplies. Le périmètre s'applique toujours, "
+"même avec la logique OR."
+
+msgid "Limit to categories"
+msgstr "Limiter aux catégories"
+
+msgid "Never apply to these categories"
+msgstr "Ne jamais appliquer à ces catégories"
+
+msgid "Limit to product IDs"
+msgstr "Limiter à ces IDs de produits"
+
+msgid "Never apply to these product IDs"
+msgstr "Ne jamais appliquer à ces IDs de produits"
+
+msgid ""
+"The Category condition excludes categories that are also in the product "
+"scope: products in the excluded categories will never match. Remove the "
+"overlap or use different categories."
+msgstr ""
+"La condition Category exclut des catégories qui sont aussi dans le "
+"périmètre d'application : les produits de ces catégories exclues ne "
+"correspondront jamais. Supprimez le chevauchement ou utilisez des "
+"catégories différentes."
+
+msgid "Rule summary"
+msgstr "Résumé de la règle"
+
+msgid ""
+"The Category condition and the product scope apply opposite rules to the "
+"same category (include vs exclude): products in this category will never "
+"match. Remove the overlap or use different categories."
+msgstr ""
+"La condition Category et le périmètre d'application appliquent des règles "
+"opposées à la même catégorie (inclure vs exclure) : les produits de cette "
+"catégorie ne correspondront jamais. Supprimez le chevauchement ou utilisez "
+"des catégories différentes."
+
+msgid ""
+"A category is both limited to and excluded in the product scope. Exclusions "
+"always win, so products in this category will never match. Remove one of "
+"them."
+msgstr ""
+"Une catégorie est à la fois limitée et exclue dans le périmètre "
+"d'application. Les exclusions l'emportent toujours : les produits de cette "
+"catégorie ne correspondront jamais. Supprimez l'un des deux."
+
+msgid "No products found."
+msgstr "Aucun produit trouvé."
+
+msgid "products %1$s"
+msgstr "les produits %1$s"
+
+msgid ""
+"The same product is both limited to and excluded. Excluded products always "
+"win, so it will never match. Remove one of them."
+msgstr ""
+"Le même produit est à la fois limité et exclu. Les exclusions l'emportent "
+"toujours : il ne correspondra jamais. Supprimez l'un des deux."
+
+msgid "You are not allowed to search products."
+msgstr "Vous n'êtes pas autorisé à rechercher des produits."
+
+msgid "Search products..."
+msgstr "Rechercher des produits..."
+
+msgid "Search categories..."
+msgstr "Rechercher des catégories..."
+
+msgid "Limit to products"
+msgstr "Limiter à ces produits"
+
+msgid ""
+"Search by name, SKU or ID. Product and category inclusions are combined "
+"with OR."
+msgstr ""
+"Recherchez par nom, SKU ou ID. Les inclusions de produits et de catégories "
+"sont combinées avec OU."
+
+msgid "Never apply to these products"
+msgstr "Ne jamais appliquer à ces produits"
+msgid "Exclusions and targeting"
+msgstr "Exclusions et ciblage"
+
+msgid "Multiple badges & ordering"
+msgstr "Badges multiples et ordre"
+
+msgid "Display several badges with visual order and deduplication."
+msgstr "Affichez plusieurs badges avec un ordre visuel et une déduplication."
+
+msgid "Multiple badges, design and position on every storefront."
+msgstr "Badges multiples, design et position sur toute la boutique."
+
+msgid "Order"
+msgstr "Ordre"
+
+msgid "Lowest order displays first. Priority decides conflicts between rules of the same configuration; order only breaks priority ties."
+msgstr "L'ordre le plus bas s'affiche en premier. La priorité tranche les conflits entre règles de même configuration ; l'ordre ne départage que les égalités de priorité."
+
+msgid "Custom image"
+msgstr "Image personnalisée"
+
+msgid "Colors"
+msgstr "Couleurs"
+
+msgid "Default colors applied to every badge type. A global background color applies to all badges; Pro lets you style each type separately."
+msgstr "Couleurs par défaut appliquées à tous les types de badge. Une couleur de fond globale s'applique à tous les badges ; la version Pro permet de styliser chaque type séparément."
+
+msgid "Default border, radius, image and icon applied to every badge type."
+msgstr "Bordure, rayon, image et icône par défaut appliqués à tous les types de badge."
+
+msgid "Per-type styles"
+msgstr "Styles par type"
+
+msgid "Custom text styles"
+msgstr "Styles des textes personnalisés"
+
+msgid "Optional overrides for each badge type. Leave a field empty to inherit the default value above."
+msgstr "Surcharges facultatives pour chaque type de badge. Laissez un champ vide pour hériter de la valeur par défaut ci-dessus."
+
+msgid "Style each custom badge text individually. Leave a field empty to inherit the type and global defaults. A custom text added elsewhere appears after refreshing this page."
+msgstr "Personnalisez chaque texte de badge personnalisé individuellement. Laissez un champ vide pour hériter des valeurs par type et globales. Un texte ajouté ailleurs apparaît après avoir rafraîchi cette page."
+
+msgid "New custom badge texts were detected."
+msgstr "De nouveaux textes de badge personnalisés ont été détectés."
+
+msgid "Refresh this page to include them."
+msgstr "Rafraîchissez cette page pour les afficher."
+
+msgid "Refresh"
+msgstr "Rafraîchir"
+
+msgid "No custom badge text found yet. Add a custom badge to a product or a rule to style it here."
+msgstr "Aucun texte de badge personnalisé pour l'instant. Ajoutez un badge personnalisé à un produit ou à une règle pour le styliser ici."
+
+msgid "Inherit"
+msgstr "Hériter"
+
+msgid "— Inherit —"
+msgstr "— Hériter —"
+
+msgid "— No icon —"
+msgstr "— Aucune icône —"
+
+msgid "Default background applied to every badge type. Leave empty to keep the built-in colors."
+msgstr "Couleur de fond par défaut appliquée à tous les types de badge. Laissez vide pour conserver les couleurs intégrées."
+
+msgid "Badge image for this group. Leave a field on “Inherit” to use the default value above; a custom upload wins over the built-in image."
+msgstr "Image du badge pour ce groupe. Laissez un champ sur « Hériter » pour utiliser la valeur par défaut ci-dessus ; une image téléversée est prioritaire sur l'image intégrée."
+
+msgid "Sparkles"
+msgstr "Étincelles"
+
+msgid "Medal"
+msgstr "Médaille"
+
+msgid "Key"
+msgstr "Clé"
+
+msgid "Cashback"
+msgstr "Cashback"
+
+msgid "Payment"
+msgstr "Paiement"
+
+msgid "Package"
+msgstr "Colis"
+
+msgid "Coupon"
+msgstr "Coupon"
+
+msgid "Limited offer"
+msgstr "Offre limitée"
+
+msgid "Target"
+msgstr "Cible"
+
+msgid "Announcement"
+msgstr "Annonce"
+
+msgid "Verified"
+msgstr "Vérifié"
+
+msgid "Not allowed"
+msgstr "Interdit"
+
+msgid "Warning"
+msgstr "Avertissement"
+
+msgid "Info"
+msgstr "Information"
+
+msgid "Top rated"
+msgstr "Mieux noté"
+
+msgid "Perfect"
+msgstr "Parfait"
+
+msgid "Lucky"
+msgstr "Chance"
+
+msgid "Recycle"
+msgstr "Recyclage"
+
+msgid "Organic"
+msgstr "Bio"
+
+msgid "Water"
+msgstr "Eau"
+
+msgid "Flower"
+msgstr "Fleur"
+
+msgid "Pumpkin"
+msgstr "Citrouille"
+
+msgid "Rainbow"
+msgstr "Arc-en-ciel"
+
+msgid "Fast shipping"
+msgstr "Livraison rapide"
+
+msgid "Home"
+msgstr "Accueil"
+
+msgid "Sale badge"
+msgstr "Badge Promotion"
+
+msgid "New badge"
+msgstr "Badge Nouveauté"
+
+msgid "Featured badge"
+msgstr "Badge En vedette"
+
+msgid "Best Seller badge"
+msgstr "Badge Meilleure vente"
+
+msgid "Display on product cards"
+msgstr "Affichage sur les cartes produit"
+
+msgid "Display on product page"
+msgstr "Affichage sur la fiche produit"
+
+msgid "Preset styling"
+msgstr "Style prédéfini"
+
+msgid "Global colors (background, text, border)"
+msgstr "Couleurs globales (fond, texte, bordure)"
+
+msgid "Global typography"
+msgstr "Typographie globale"
+
+msgid "Global spacing"
+msgstr "Espacement global"
+
+msgid "Borders and corner radius"
+msgstr "Bordures et arrondis"
+
+msgid "Global position"
+msgstr "Position globale"
+
+msgid "Built-in icons"
+msgstr "Icônes intégrées"
+
+msgid "Global custom icon (upload)"
+msgstr "Icône personnalisée globale (upload)"
+
+msgid "Style per badge type"
+msgstr "Style par type de badge"
+
+msgid "Style per custom text"
+msgstr "Style par texte personnalisé"
+
+msgid "Badge image — preset template"
+msgstr "Image de badge — modèle prédéfini"
+
+msgid "Badge image — custom visual"
+msgstr "Image de badge — visuel personnalisé"
+
+msgid "Advanced positioning (multi-badges)"
+msgstr "Positionnement avancé (multi-badges)"
+
+msgid "Multiple simultaneous badges"
+msgstr "Plusieurs badges simultanés"
+
+msgid "Badge order"
+msgstr "Ordre des badges"
+
+msgid "Automatic New badge duration"
+msgstr "Durée automatique du badge Nouveauté"
+
+msgid "Stock threshold"
+msgstr "Seuil de stock"
+
+msgid "Price conditions"
+msgstr "Conditions de prix"
+
+msgid "Category conditions"
+msgstr "Conditions de catégorie"
+
+msgid "AND / OR combination"
+msgstr "Combinaison ET / OU"
+
+msgid "Exclusion rules"
+msgstr "Règles d'exclusion"
+
+msgid "Advanced variable products"
+msgstr "Produits variables avancés"
+
+msgid "Manual assignment per product"
+msgstr "Attribution manuelle par produit"
+
+msgid "Display conflict handling"
+msgstr "Gestion des conflits d'affichage"
+
+msgid "Basic"
+msgstr "Basique"
+
+msgid "Manual"
+msgstr "Manuel"
+
+msgid "Automatic"
+msgstr "Automatique"
+
+msgid "Manual + rules"
+msgstr "Manuel + règles"
+
+msgid "Advanced styling"
+msgstr "Style avancé"
+
+msgid "Per-type and per-text overrides for colors, typography, borders, icons and badge images."
+msgstr "Surcharges par type et par texte pour les couleurs, la typographie, les bordures, les icônes et les images de badge."
+
+msgid "Upgrade to Pro to automate badges, display several at once, style each type or custom text and add badge images."
+msgstr "Passez à la version Pro pour automatiser les badges, en afficher plusieurs à la fois, styliser chaque type ou texte personnalisé et ajouter des images de badge."
+
+msgid "Multiple badges, advanced styling and badge images on every storefront."
+msgstr "Badges multiples, style avancé et images de badge sur toute la boutique."
+
+msgid "Starburst"
+msgstr "Éclat"
+
+msgid "Flash star"
+msgstr "Étoile flash"
+
+msgid "Rays star"
+msgstr "Étoile rayons"
+
+msgid "Jagged star"
+msgstr "Étoile dentelée"
+
+msgid "Promo star"
+msgstr "Étoile promo"
+
+msgid "Impact star"
+msgstr "Étoile impact"
+
+msgid "Spark star"
+msgstr "Étoile éclat"
+
+msgid "Octagon"
+msgstr "Octogone"
+
+msgid "Medallion"
+msgstr "Médaillon"
+
+msgid "Faceted medallion"
+msgstr "Médaillon facetté"
+
+msgid "Cloud seal"
+msgstr "Sceau nuage"
+
+msgid "Flower seal"
+msgstr "Feston fleur"
+
+msgid "Stamp"
+msgstr "Timbre"
+
+msgid "Wave seal"
+msgstr "Sceau ondulé"
+
+msgid "Fine sawtooth"
+msgstr "Cranté fin"
+
+msgid "Bold sawtooth"
+msgstr "Cranté épais"
+
+msgid "Micro sawtooth"
+msgstr "Micro-cranté"
+
+msgid "Gear"
+msgstr "Roue crantée"
+
+msgid "Large circle"
+msgstr "Grand cercle"
+
+msgid "Wide oval"
+msgstr "Ovale large"
+
+msgid "Soft square"
+msgstr "Carré doux"
+
+msgid "Vertical rectangle"
+msgstr "Rectangle vertical"
+
+msgid "Pill / Capsule"
+msgstr "Pilule / Capsule"
+
+msgid "Hexagon"
+msgstr "Hexagone"
+
+msgid "Flat seal"
+msgstr "Sceau rond plat"
+
+msgid "Shield"
+msgstr "Bouclier"
+
+msgid "Heart star"
+msgstr "Étoile cœur"
+
+msgid "Flat gear"
+msgstr "Roue dentée plate"
+
+msgid "Scalloped round"
+msgstr "Festonné rond"
+
+msgid "Full banner"
+msgstr "Bannière pleine"
+
+msgid "Horizontal label"
+msgstr "Étiquette horizontale"
+
+msgid "Vertical label"
+msgstr "Étiquette verticale"
+
+msgid "Page corner"
+msgstr "Coin de page"
+
+msgid "Heart rosette"
+msgstr "Rosace cœur"
+
+msgid "Top ribbon"
+msgstr "Ruban latéral haut"
+
+msgid "Simple octagon"
+msgstr "Octogone simple"
+
+msgid "Shadow"
+msgstr "Ombre"
+
+msgid "Drop shadow applied to every badge (and to the badge image / shape, following its outline). Pick a shadow color to enable it; the offset, blur and opacity fields then refine it."
+msgstr "Ombre portée appliquée à chaque badge (et à l'image / forme du badge, en suivant son contour). Choisissez une couleur d'ombre pour l'activer ; les champs décalage, flou et opacité l'affinent ensuite."
+
+msgid "Shadow offset X (px)"
+msgstr "Ombre - décalage X (px)"
+
+msgid "Shadow offset Y (px)"
+msgstr "Ombre - décalage Y (px)"
+
+msgid "Shadow blur (px)"
+msgstr "Ombre - flou (px)"
+
+msgid "Shadow spread (px)"
+msgstr "Ombre - diffusion (px)"
+
+msgid "Shadow color"
+msgstr "Couleur de l'ombre"
+
+msgid "Shadow opacity (%)"
+msgstr "Ombre - opacité (%)"
+
+msgid "Leave empty for no shadow (the built-in default shadow is kept). Pick a color to enable the shadow above."
+msgstr "Laisser vide pour aucune ombre (l'ombre par défaut intégrée est conservée). Choisissez une couleur pour activer l'ombre ci-dessus."
+
+msgid "General"
+msgstr "Général"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "Colors & borders"
+msgstr "Couleurs et bordures"
+
+msgid "Other"
+msgstr "Autres"
+
+msgid "Settings sections"
+msgstr "Sections des réglages"
+
+msgid "Badge background color"
+msgstr "Couleur de fond du badge"
+
+msgid "Badge text color"
+msgstr "Couleur du texte du badge"
+
+msgid "Badge border width (px)"
+msgstr "Épaisseur de bordure du badge (px)"
+
+msgid "Badge border color"
+msgstr "Couleur de bordure du badge"
+
+msgid "Badge corner radius (px)"
+msgstr "Rayon des coins du badge (px)"
+
+msgid "Border drawn around the badge box, not around the text or the image."
+msgstr "Bordure dessinée autour du cadre du badge, pas autour du texte ni de l'image."
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "Toggle preview"
+msgstr "Afficher/masquer l'aperçu"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Semi-bold"
+msgstr "Semi-gras"
+
+msgid "Bold"
+msgstr "Gras"
+
+msgid "Badge types"
+msgstr "Types de badges"
+
+msgid "Custom badge texts"
+msgstr "Textes de badges personnalisés"
+
+msgid "New (no text)"
+msgstr "Nouveau (sans texte)"
+
+msgid "Sale (no text)"
+msgstr "Promo (sans texte)"
+
+msgid "50 percent off (no text)"
+msgstr "50 % de réduction (sans texte)"
+
+msgid "Best offer (no text)"
+msgstr "Meilleure offre (sans texte)"
+
+msgid "Best (no text)"
+msgstr "Meilleur (sans texte)"
+
+msgid "Hot (no text)"
+msgstr "Tendance (sans texte)"
+
+msgid "Special (no text)"
+msgstr "Spécial (sans texte)"
+
+msgid "Priority"
+msgstr "Priorité"
+
+msgid "When two rules share the same trigger configuration but different values, the higher priority wins and only that badge is shown. Ties fall back to Display order. Default 0."
+msgstr "Lorsque deux règles partagent la même configuration de déclenchement mais avec des valeurs différentes, la priorité la plus haute gagne et seule cette badge est affichée. En cas d'égalité, l'ordre d'affichage tranche. Défaut : 0."
+
+msgid "Solid"
+msgstr "Uni"
+
+msgid "Gradient"
+msgstr "Dégradé"
+
+msgid "Add color"
+msgstr "Ajouter une couleur"
+
+msgid "Remove color"
+msgstr "Supprimer la couleur"
+
+msgid "Badge background"
+msgstr "Fond du badge"
+
+msgid "Background"
+msgstr "Fond"
+
+msgid "Start color"
+msgstr "Couleur de départ"
+
+msgid "Additional colors"
+msgstr "Couleurs supplémentaires"
+
+msgid "Gradient angle (°)"
+msgstr "Angle du dégradé (°)"
+
+msgid "Gradient type"
+msgstr "Type de dégradé"
+
+msgid "Linear"
+msgstr "Linéaire"
+
+msgid "Radial"
+msgstr "Radial"

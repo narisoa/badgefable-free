@@ -1,0 +1,20 @@
+# .wslconfig — exemple de réglages WSL2 pour accélérer Docker/wp-env.
+#
+# Installation :
+#   1) copier ce fichier vers  %UserProfile%\.wslconfig   (ex. C:\Users\DELL\.wslconfig)
+#   2) appliquer :  wsl --shutdown
+#
+# Ajuster memory/processors selon la machine (laisser ~2 Go / 2 cœurs à Windows).
+# Voir 08-compatibilite-environnements-tests.md §9.3.
+
+[wsl2]
+# RAM allouée à la VM WSL2 (les conteneurs wp-env + MySQL vivent dedans).
+memory=8GB
+# Nombre de vCPU exposés (>= 4 recommandé pour éviter la contention multi-stacks).
+processors=4
+# Swap (utile si plusieurs envs tournent).
+swap=2GB
+# Rapport mémoire au fil de l'eau (évite que la VM garde toute la RAM réservée).
+pageReporting=true
+# (Optionnel) noyau personnalisé — laisser commenté par défaut.
+#kernel=C:\\Users\\DELL\\bzImage
