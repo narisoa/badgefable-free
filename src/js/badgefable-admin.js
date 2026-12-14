@@ -474,7 +474,8 @@
 			var glyph = String( $select.find( 'option:selected' ).attr( 'data-glyph' ) || '' );
 			var label = thumb.find( '[data-badgefable-icon-glyph]' );
 
-			label.text( glyph );
+			label.attr( 'data-glyph', glyph );
+			label.text( '' );
 
 			if ( ! glyph ) {
 				thumb.attr( 'hidden', true );
@@ -612,6 +613,7 @@
 			var $previewStage = $livePreview.find( '[data-badgefable-preview-stage]' );
 			var $previewCaption = $livePreview.find( '[data-badgefable-preview-caption]' );
 			var $previewToggle = $livePreview.find( '[data-badgefable-preview-toggle]' );
+			var $previewMeta = $livePreview.find( '[data-badgefable-preview-meta]' );
 
 			var previewData = window.badgefablePreviewData || null;
 			var previewCurrent = { key: 'global', type: 'custom', text: 'BADGE' };
@@ -692,6 +694,7 @@
 
 				$previewStage.html( globalMarkup );
 				$previewCaption.text( globalCaption );
+				$previewMeta.text( '' ).attr( 'hidden', true );
 
 				if ( ! previewUserClosed && ! $livePreview.hasClass( 'is-open' ) ) {
 					setPreviewOpen( true );
@@ -730,6 +733,10 @@
 				previewCurrent.key = key;
 				$previewStage.html( $source.html() );
 				$previewCaption.text( previewCurrent.text );
+
+				var visualText = String( $source.attr( 'data-badgefable-preview-visual' ) || '' );
+				$previewMeta.text( visualText ).attr( 'hidden', ! visualText );
+
 				scheduleRefresh();
 			};
 
@@ -765,11 +772,36 @@
 
 			$settingsForm.find( '.badgefable-md' ).addClass( 'is-enhanced' );
 
+			// Remember the selected group per master-detail list so that, after
+			// saving the settings (which reloads the page), the same badge group
+			// stays selected instead of resetting to the first one.
+			var mdStoreKey = function( $md ) {
+				return 'badgefableMdGroup:' + String( $md.attr( 'data-badgefable-md' ) || '' );
+			};
+
+			$settingsForm.find( '.badgefable-md' ).each( function() {
+				var $md    = $( this );
+				var stored = null;
+
+				try {
+					stored = window.localStorage.getItem( mdStoreKey( $md ) );
+				} catch ( e ) {}
+
+				if ( stored && $md.find( '.badgefable-md__item[data-badgefable-md-target="' + stored + '"]' ).length ) {
+					activateMasterDetail( $md, stored );
+				}
+			} );
+
 			$settingsForm.on( 'click', '.badgefable-md__item', function() {
 				var $md = $( this ).closest( '.badgefable-md' );
 				var id  = $( this ).attr( 'data-badgefable-md-target' );
 
 				activateMasterDetail( $md, id );
+
+				try {
+					window.localStorage.setItem( mdStoreKey( $md ), id );
+				} catch ( e ) {}
+
 				showGroupPreview( $md.find( '.badgefable-md__panel.is-active' ).first() );
 			} );
 

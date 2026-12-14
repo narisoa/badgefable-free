@@ -54,6 +54,8 @@ const DEFAULT_PLURAL_FORMS = 'nplurals=2; plural=(n != 1);';
 
 const PHP_PATTERN =
 	/(?:esc_html__|esc_attr__|esc_html_e|esc_attr_e|__)\(\s*'((?:[^'\\]|\\.)*)'\s*,\s*'badgefable'\s*\)/g;
+const PHP_X_PATTERN =
+	/(?:esc_html_x|esc_attr_x|_x)\(\s*'((?:[^'\\]|\\.)*)'\s*,\s*'((?:[^'\\]|\\.)*)'\s*,\s*'badgefable'\s*\)/g;
 const JS_PATTERN =
 	/(?:wp\.i18n\.)?__\(\s*'((?:[^'\\]|\\.)*)'\s*,\s*'badgefable'\s*\)/g;
 
@@ -127,6 +129,19 @@ function collectSources( jsOnly = false ) {
 			const line = content.slice( 0, match.index ).split( '\n' ).length;
 			const msgid = match[ 1 ].replace( /\\(['\\])/g, '$1' );
 			add( '', rel, line, msgid );
+		}
+
+		// Contextual strings (`_x`, `esc_html_x`, `esc_attr_x`).
+		if ( ! file.endsWith( '.js' ) ) {
+			PHP_X_PATTERN.lastIndex = 0;
+			let xmatch;
+
+			while ( ( xmatch = PHP_X_PATTERN.exec( content ) ) !== null ) {
+				const line = content.slice( 0, xmatch.index ).split( '\n' ).length;
+				const msgid = xmatch[ 1 ].replace( /\\(['\\])/g, '$1' );
+				const context = xmatch[ 2 ].replace( /\\(['\\])/g, '$1' );
+				add( context, rel, line, msgid );
+			}
 		}
 	}
 

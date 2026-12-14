@@ -12,7 +12,7 @@
 Plugin Name: BadgeFable - Product Badges for WooCommerce
 Plugin URI: https://i-naridigit.com/products/badgefable/
 Description: Smart badges for WooCommerce products (Sale, New, Featured, Best Seller + custom). Manual badges in Free, automatic rules in Pro.
-Version: 1.0.0
+Version: 1.0.2
 Requires at least: 6.8
 Requires PHP: 7.4
 Requires Plugins: woocommerce

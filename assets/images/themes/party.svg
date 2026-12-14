@@ -1,20 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Party">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
   <defs>
-    <linearGradient id="badgefable-party" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#6d28d9"/>
-      <stop offset="1" stop-color="#0ea5e9"/>
+    <linearGradient id="partyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a86ff" />
+      <stop offset="50%" stop-color="#8338ec" />
+      <stop offset="100%" stop-color="#ff006e" />
     </linearGradient>
+    <linearGradient id="partyBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffbe0b" />
+      <stop offset="100%" stop-color="#fb5607" />
+    </linearGradient>
+    <filter id="shadowParty" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
   </defs>
-  <rect width="300" height="100" fill="url(#badgefable-party)"/>
-  <g opacity="0.9">
-    <circle cx="24" cy="20" r="4" fill="#facc15"/>
-    <circle cx="70" cy="66" r="3.5" fill="#f472b6"/>
-    <circle cx="126" cy="26" r="4" fill="#34d399"/>
-    <circle cx="178" cy="72" r="3.5" fill="#fb923c"/>
-    <circle cx="232" cy="24" r="4" fill="#f87171"/>
-    <circle cx="282" cy="66" r="3.5" fill="#a78bfa"/>
-    <rect x="46" y="80" width="8" height="8" rx="1.5" fill="#fde047" opacity="0.9" transform="rotate(20 50 84)"/>
-    <rect x="150" y="12" width="8" height="8" rx="1.5" fill="#67e8f9" opacity="0.9" transform="rotate(-25 154 16)"/>
-    <rect x="258" y="34" width="8" height="8" rx="1.5" fill="#fda4af" opacity="0.9" transform="rotate(35 262 38)"/>
+
+  <g filter="url(#shadowParty)">
+    
+    <polygon points="65,144 48,192 71,179 87,192 94,150" fill="#3a86ff" />
+    <polygon points="135,144 152,192 129,179 113,192 106,150" fill="#ff006e" />
+
+    
+    <polygon points="100,16 178,72 148,160 52,160 22,72" fill="url(#partyGrad)" stroke="url(#partyBorder)" stroke-width="5" stroke-linejoin="round" />
   </g>
+
+  
+  <circle cx="56" cy="24" r="4.5" fill="#ff006e" />
+  <circle cx="144" cy="24" r="4.5" fill="#ffbe0b" />
+  <rect x="14" y="62" width="8" height="8" rx="2" fill="#06d6a0" transform="rotate(25 18 66)" />
+  <rect x="178" y="62" width="8" height="8" rx="2" fill="#ffbe0b" transform="rotate(-25 182 66)" />
+
+  
+  <text x="100" y="96" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Impact, Arial, sans-serif" font-weight="900" font-size="38" fill="#ffffff" letter-spacing="1">PARTY</text>
+  <text x="100" y="138" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Impact, Arial, sans-serif" font-weight="900" font-size="36" fill="#ffbe0b" letter-spacing="2">TIME</text>
 </svg>

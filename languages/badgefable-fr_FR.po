@@ -977,6 +977,16 @@ msgstr "Montant de la remise"
 msgid "Category"
 msgstr "Catégorie"
 
+#: templates/rules.php
+msgid "Attribute"
+msgstr "Attribut"
+
+msgid "Attribute of the selected variation. Pick the attribute on the left, then enter one or more slugs (e.g. red, blue). Only applies to variable products."
+msgstr "Attribut de la variation sélectionnée. Choisissez l'attribut à gauche, puis saisissez un ou plusieurs slugs (ex. red, blue). S'applique uniquement aux produits variables."
+
+msgid "red, blue"
+msgstr "red, blue"
+
 #: templates/rules.php:98
 msgid "Stock status"
 msgstr "État du stock"
@@ -2110,6 +2120,42 @@ msgstr "Ruban latéral haut"
 msgid "Simple octagon"
 msgstr "Octogone simple"
 
+msgid "Burst banner oval"
+msgstr "Bannière éclat ovale"
+
+msgid "Chamfer pill wide"
+msgstr "Pilule chanfreinée large"
+
+msgid "Cloud pill oval"
+msgstr "Pilule nuage ovale"
+
+msgid "Gear badge oval"
+msgstr "Badge engrenage ovale"
+
+msgid "Jagged banner oval"
+msgstr "Bannière dentelée ovale"
+
+msgid "Micro sawtooth oval"
+msgstr "Micro dents de scie ovale"
+
+msgid "Sawtooth oval wide"
+msgstr "Dents de scie ovale large"
+
+msgid "Scallop label oval"
+msgstr "Étiquette festonnée ovale"
+
+msgid "Seal wave oval"
+msgstr "Sceau vague ovale"
+
+msgid "Serrated capsule oval"
+msgstr "Capsule crantée ovale"
+
+msgid "Starburst pill wide"
+msgstr "Pilule éclat large"
+
+msgid "Wave capsule oval"
+msgstr "Capsule vague ovale"
+
 msgid "Shadow"
 msgstr "Ombre"
 
@@ -2166,6 +2212,9 @@ msgstr "Couleur de bordure du badge"
 
 msgid "Badge corner radius (px)"
 msgstr "Rayon des coins du badge (px)"
+
+msgid "Corner of the product image for this badge only. Inherit uses the global position."
+msgstr "Coin de l'image du produit pour ce badge uniquement. Hériter utilise la position globale."
 
 msgid "Border drawn around the badge box, not around the text or the image."
 msgstr "Bordure dessinée autour du cadre du badge, pas autour du texte ni de l'image."
@@ -2253,3 +2302,171 @@ msgstr "Linéaire"
 
 msgid "Radial"
 msgstr "Radial"
+
+msgid "Effective visual"
+msgstr "Visuel appliqué"
+
+msgid "set in this group"
+msgstr "défini dans ce groupe"
+
+msgid "inherited from the global default"
+msgstr "hérité du réglage global"
+
+msgid "inherited from the badge type"
+msgstr "hérité du type de badge"
+
+msgid "inherited"
+msgstr "hérité"
+
+msgid "attachment #%d"
+msgstr "pièce jointe #%d"
+
+msgid "No visual (text only)"
+msgstr "Aucun visuel (texte seul)"
+
+msgid "No image — text badge only"
+msgstr "Aucune image — badge texte seul"
+
+msgid "Image: %s"
+msgstr "Image : %s"
+
+msgid "Image (inherited): %s"
+msgstr "Image (héritée) : %s"
+
+msgid "Preset: %s"
+msgstr "Modèle : %s"
+
+msgid "Linked to the group “%s”. The file name has no effect: the visual follows the group you edit, not the file name. Leave on “Inherit” to use the type/global value."
+msgstr "Lié au groupe « %s ». Le nom du fichier n'a aucun effet : le visuel suit le groupe que vous modifiez, pas le nom du fichier. Laissez sur « Hériter » pour utiliser la valeur du type/global."
+
+#: inc/Base/BaseController.php:70
+msgid "Hide theme &amp; WooCommerce sale badges"
+msgstr "Masquer les badges « en promotion » du thème et de WooCommerce"
+
+#: inc/Pages/Dashboard.php:136
+msgid ""
+"Hide the badges added by the theme/WooCommerce so only BadgeFable badges "
+"show. Targets: .onsale, .wc-block-grid__product-onsale, "
+".product-sale-badge, .sale-badge, .badge-sale (extendable with the "
+"<code>badgefable_theme_badge_selectors</code> filter)."
+msgstr ""
+"Masque les badges ajoutés par le thème/WooCommerce pour n’afficher que ceux "
+"de BadgeFable. Cibles : .onsale, .wc-block-grid__product-onsale, "
+".product-sale-badge, .sale-badge, .badge-sale (extensible avec le filtre "
+"<code>badgefable_theme_badge_selectors</code>)."
+
+#: inc/Pages/Dashboard.php:161
+msgid "Extra theme badge selectors to hide"
+msgstr "Sélecteurs de badges de thème supplémentaires à masquer"
+
+#: inc/Pages/Dashboard.php:161
+msgid ""
+"Optional. Add CSS selectors for any other badge added by your theme (one "
+"per line or comma-separated). Only used when \"Hide theme &amp; WooCommerce "
+"sale badges\" is enabled."
+msgstr ""
+"Optionnel. Ajoutez des sélecteurs CSS pour tout autre badge ajouté par "
+"votre thème (un par ligne ou séparés par des virgules). Utilisé seulement "
+"lorsque « Masquer les badges du thème et de WooCommerce » est activé."
+
+#: templates/admin.php:39
+msgid "Global position (4 corners, offsets, mobile)"
+msgstr "Position globale (4 coins, décalages, mobile)"
+
+#: templates/admin.php:53
+msgid "Stock threshold (LOW STOCK)"
+msgstr "Seuil de stock (LOW STOCK)"
+
+#: templates/admin.php:54
+msgid "Price and discount conditions"
+msgstr "Conditions de prix et de remise"
+
+#: templates/admin.php:55
+msgid "Category targeting and exclusions"
+msgstr "Ciblage et exclusions par catégorie"
+
+#: templates/admin.php:60
+msgid "Priority updates and support"
+msgstr "Mises à jour prioritaires et support"
+
+#: templates/admin.php:184
+msgid ""
+"BadgeFable Pro adds automatic rules, scheduling, multiple badges, "
+"variable-product badges and advanced styling — while your Free badges and "
+"settings stay exactly as they are."
+msgstr ""
+"BadgeFable Pro ajoute les règles automatiques, la planification, les badges "
+"multiples, les badges par variation et le style avancé — tandis que vos "
+"badges et réglages gratuits restent exactement tels quels."
+
+#: templates/admin.php:210
+msgid ""
+"Set rules once and let BadgeFable badge your catalog automatically — no "
+"product-by-product editing."
+msgstr ""
+"Configurez les règles une fois et laissez BadgeFable badger votre catalogue "
+"automatiquement — sans édition produit par produit."
+
+#: templates/admin.php:215
+msgid ""
+"Highlight promotions, low stock, new arrivals and premium picks at exactly "
+"the right time."
+msgstr ""
+"Mettez en avant les promotions, le stock faible, les nouveautés et les "
+"articles premium au bon moment."
+
+#: templates/admin.php:220
+msgid ""
+"Multiple ordered badges, per-type and per-text styling, badge images and "
+"live per-variation badges."
+msgstr ""
+"Plusieurs badges ordonnés, du style par type et par texte, des images de "
+"badge et des badges dynamiques par variation."
+
+#: inc/Base/BadgeManager.php:131
+msgctxt "badge default text"
+msgid "SALE"
+msgstr "PROMO"
+
+#: inc/Base/BadgeManager.php:132
+msgctxt "badge default text"
+msgid "NEW"
+msgstr "NOUVEAU"
+
+#: inc/Base/BadgeManager.php:133
+msgctxt "badge default text"
+msgid "FEATURED"
+msgstr "EN VEDETTE"
+
+#: inc/Base/BadgeManager.php:134
+msgctxt "badge default text"
+msgid "BEST SELLER"
+msgstr "BEST-SELLER"
+
+#: inc/Base/StyleController.php:836
+msgid "Badge texts"
+msgstr "Textes des badges"
+
+#: inc/Base/StyleController.php:837
+msgid ""
+"Default text shown on each badge type. Leave a field empty to use the "
+"translated default, which follows the site language."
+msgstr ""
+"Texte par défaut affiché sur chaque type de badge. Laissez un champ vide "
+"pour utiliser le texte traduit par défaut, qui suit la langue du site."
+
+#: inc/Base/StyleController.php:908
+msgid "Sale badge text"
+msgstr "Texte du badge Promo"
+
+#: inc/Base/StyleController.php:909
+msgid "New badge text"
+msgstr "Texte du badge Nouveau"
+
+#: inc/Base/StyleController.php:910
+msgid "Featured badge text"
+msgstr "Texte du badge En vedette"
+
+#: inc/Base/StyleController.php:911
+msgid "Best Seller badge text"
+msgstr "Texte du badge Best-seller"

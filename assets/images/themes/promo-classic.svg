@@ -1,16 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Classic promo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
   <defs>
-    <linearGradient id="badgefable-promo" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ef4444"/>
-      <stop offset="1" stop-color="#b91c1c"/>
+    <radialGradient id="promoGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff595e" />
+      <stop offset="65%" stop-color="#d90429" />
+      <stop offset="100%" stop-color="#8d0801" />
+    </radialGradient>
+    <linearGradient id="ribbonTail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8d0801" />
+      <stop offset="50%" stop-color="#d90429" />
+      <stop offset="100%" stop-color="#9b2226" />
     </linearGradient>
-    <pattern id="badgefable-stripes" width="16" height="16" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
-      <rect width="8" height="16" fill="#ffffff" opacity="0.12"/>
-    </pattern>
+    <filter id="shadowPromo" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
   </defs>
-  <rect width="300" height="100" fill="url(#badgefable-promo)"/>
-  <rect width="300" height="100" fill="url(#badgefable-stripes)"/>
-  <g fill="#ffffff" opacity="0.9" font-family="Arial, Helvetica, sans-serif" font-weight="700">
-    <text x="150" y="66" text-anchor="middle" font-size="52">%</text>
+
+  <g filter="url(#shadowPromo)">
+    
+    <polygon points="60,132 38,192 65,178 84,194 94,142" fill="url(#ribbonTail)" />
+    <polygon points="140,132 162,192 135,178 116,194 106,142" fill="url(#ribbonTail)" />
+
+    
+    <polygon points="182.0,86.0 175.0,95.9 179.2,107.2 169.8,115.0 171.1,127.0 159.9,132.1 158.0,144.0 145.9,146.1 141.0,156.9 128.7,155.9 121.2,165.1 109.7,160.9 100.0,168.0 90.3,160.9 78.8,165.1 71.3,155.9 59.0,156.9 54.1,146.1 42.0,144.0 40.1,132.1 28.9,127.0 30.2,115.0 20.8,107.2 25.0,95.9 18.0,86.0 25.0,76.1 20.8,64.8 30.2,57.0 28.9,45.0 40.1,39.9 42.0,28.0 54.1,25.9 59.0,15.1 71.3,16.1 78.8,6.9 90.3,11.1 100.0,4.0 109.7,11.1 121.2,6.9 128.7,16.1 141.0,15.1 145.9,25.9 158.0,28.0 159.9,39.9 171.1,45.0 169.8,57.0 179.2,64.8 175.0,76.1" fill="url(#promoGrad)" stroke="#ffd166" stroke-width="3" />
+    <circle cx="100" cy="86" r="65" fill="none" stroke="#ffd166" stroke-width="3" />
   </g>
+
+  
+  <text x="90" y="96" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Impact, Arial, sans-serif" font-weight="900" font-size="56" fill="#ffffff" letter-spacing="-1">-50</text>
+  <text x="145" y="74" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Impact, Arial, sans-serif" font-weight="900" font-size="26" fill="#ffd166">%</text>
+  <text x="100" y="130" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-weight="900" font-size="26" fill="#ffd166" letter-spacing="3">OFF</text>
 </svg>

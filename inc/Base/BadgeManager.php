@@ -35,6 +35,14 @@ class BadgeManager extends BaseController {
     protected $rule_engine;
 
     /**
+     * Cache of the translated default labels for this request (shared by
+     * every instance so the locale is resolved at most once).
+     *
+     * @var array|null
+     */
+    protected static $default_labels;
+
+    /**
      * Register the metabox and save hooks.
      *
      * @return void
@@ -51,27 +59,28 @@ class BadgeManager extends BaseController {
     }
 
     /**
-     * Available badge types. Default labels are stored as content
-     * (canonical English strings) while option labels are UI strings.
+     * Available badge types. The `label` is the text actually rendered on the
+     * badge (stored override or translated default); `option` is the UI string.
      *
      * @return array
      */
     public function getTypes() {
+        $labels = $this->getLabels();
         return array(
             'sale'       => array(
-                'label'  => 'SALE',
+                'label'  => $labels['sale'],
                 'option' => __( 'Sale (WooCommerce promotion)', 'badgefable' ),
             ),
             'new'        => array(
-                'label'  => 'NEW',
+                'label'  => $labels['new'],
                 'option' => __( 'New', 'badgefable' ),
             ),
             'featured'   => array(
-                'label'  => 'FEATURED',
+                'label'  => $labels['featured'],
                 'option' => __( 'Featured', 'badgefable' ),
             ),
             'bestseller' => array(
-                'label'  => 'BEST SELLER',
+                'label'  => $labels['bestseller'],
                 'option' => __( 'Best Seller', 'badgefable' ),
             ),
             'custom'     => array(
@@ -82,14 +91,73 @@ class BadgeManager extends BaseController {
     }
 
     /**
-     * Flat map of type => default badge text (used by the admin preview).
+     * Effective badge text per type: the merchant's override when set, else the
+     * translated default. This is the single source of truth used by manual
+     * badges, automatic rules and the admin preview.
      *
      * @return array
      */
     public function getLabels() {
+        $defaults = $this->getDefaultLabels();
+        $stored = $this->storedLabels();
         $labels = array();
-        foreach ( $this->getTypes() as $key => $type ) {
-            $labels[$key] = $type['label'];
+        foreach ( $defaults as $type => $default ) {
+            $labels[$type] = ( isset( $stored[$type] ) && '' !== $stored[$type] ? $stored[$type] : $default );
+        }
+        return $labels;
+    }
+
+    /**
+     * Translatable default texts, resolved in the site locale (never the admin
+     * user locale) so the settings preview matches the storefront.
+     *
+     * @return array
+     */
+    public function getDefaultLabels() {
+        if ( is_array( self::$default_labels ) ) {
+            return self::$default_labels;
+        }
+        $switched = false;
+        if ( function_exists( 'get_user_locale' ) && function_exists( 'switch_to_locale' ) ) {
+            $site_locale = ( function_exists( 'get_locale' ) ? get_locale() : '' );
+            if ( '' !== $site_locale && get_user_locale() !== $site_locale ) {
+                $switched = switch_to_locale( $site_locale );
+            }
+        }
+        self::$default_labels = array(
+            'sale'       => _x( 'SALE', 'badge default text', 'badgefable' ),
+            'new'        => _x( 'NEW', 'badge default text', 'badgefable' ),
+            'featured'   => _x( 'FEATURED', 'badge default text', 'badgefable' ),
+            'bestseller' => _x( 'BEST SELLER', 'badge default text', 'badgefable' ),
+            'custom'     => '',
+        );
+        if ( $switched ) {
+            restore_previous_locale();
+        }
+        return self::$default_labels;
+    }
+
+    /**
+     * Merchant overrides stored in the `badgefable` option (empty = default).
+     *
+     * @return array
+     */
+    protected function storedLabels() {
+        $option = get_option( 'badgefable', array() );
+        if ( !is_array( $option ) ) {
+            return array();
+        }
+        $labels = array();
+        foreach ( array(
+            'sale',
+            'new',
+            'featured',
+            'bestseller'
+        ) as $type ) {
+            $key = 'badgefable_label_' . $type;
+            if ( isset( $option[$key] ) ) {
+                $labels[$type] = trim( (string) $option[$key] );
+            }
         }
         return $labels;
     }

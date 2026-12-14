@@ -74,10 +74,10 @@ class StyleController extends BaseController {
 			'badgefable_design_radius'              => 4,
 			'badgefable_design_shadow_x'            => 0,
 			'badgefable_design_shadow_y'            => 1,
-			'badgefable_design_shadow_blur'         => 3,
+			'badgefable_design_shadow_blur'         => 1,
 			'badgefable_design_shadow_spread'       => 0,
 			'badgefable_design_shadow_color'        => '',
-			'badgefable_design_shadow_opacity'      => 25,
+			'badgefable_design_shadow_opacity'      => 80,
 			'badgefable_design_position'            => 'top-left',
 			'badgefable_design_offset_x'            => 8,
 			'badgefable_design_offset_y'            => 8,
@@ -90,6 +90,11 @@ class StyleController extends BaseController {
 			'badgefable_design_icon_image_id'       => 0,
 			'badgefable_design_icon_size'           => 14,
 			'badgefable_design_icon_only'           => 0,
+			// Merchant-facing default badge texts (empty = translated default).
+			'badgefable_label_sale'                 => '',
+			'badgefable_label_new'                  => '',
+			'badgefable_label_featured'             => '',
+			'badgefable_label_bestseller'           => '',
 		);
 	}
 
@@ -263,7 +268,7 @@ class StyleController extends BaseController {
 		$glyph  = isset( $glyphs[ $value ] ) ? $glyphs[ $value ] : '';
 
 		echo '<span class="badgefable-icon-thumb" data-badgefable-icon-thumb' . ( '' === $glyph ? ' hidden' : '' ) . '>';
-		echo '<span class="badgefable-icon-thumb__glyph wp-exclude-emoji" data-badgefable-icon-glyph>' . esc_html( $glyph ) . '</span>';
+		echo '<span class="badgefable-icon-thumb__glyph" data-badgefable-icon-glyph data-glyph="' . esc_attr( $glyph ) . '"></span>';
 		echo '</span>';
 	}
 
@@ -422,7 +427,7 @@ class StyleController extends BaseController {
 			$icon = $this->resolveIcon( $args );
 			if ( '' !== $icon ) {
 				$glyphs = $this->iconGlyphs();
-				$out   .= '<span class="badgefable-badge-icon wp-exclude-emoji" aria-hidden="true">' . esc_html( $glyphs[ $icon ] ) . '</span>';
+				$out   .= '<span class="badgefable-badge-icon" data-badgefable-icon="' . esc_attr( $glyphs[ $icon ] ) . '" aria-hidden="true"></span>';
 			}
 		}
 
@@ -776,9 +781,9 @@ class StyleController extends BaseController {
 		$value['badgefable_design_radius']              = $this->clampInt( $value['badgefable_design_radius'] ?? $d['badgefable_design_radius'], 0, 30, 4 );
 		$value['badgefable_design_shadow_x']            = $this->clampInt( $value['badgefable_design_shadow_x'] ?? $d['badgefable_design_shadow_x'], -100, 100, 0 );
 		$value['badgefable_design_shadow_y']            = $this->clampInt( $value['badgefable_design_shadow_y'] ?? $d['badgefable_design_shadow_y'], -100, 100, 1 );
-		$value['badgefable_design_shadow_blur']         = $this->clampInt( $value['badgefable_design_shadow_blur'] ?? $d['badgefable_design_shadow_blur'], 0, 200, 3 );
+		$value['badgefable_design_shadow_blur']         = $this->clampInt( $value['badgefable_design_shadow_blur'] ?? $d['badgefable_design_shadow_blur'], 0, 200, 1 );
 		$value['badgefable_design_shadow_spread']       = $this->clampInt( $value['badgefable_design_shadow_spread'] ?? $d['badgefable_design_shadow_spread'], -100, 100, 0 );
-		$value['badgefable_design_shadow_opacity']      = $this->clampInt( $value['badgefable_design_shadow_opacity'] ?? $d['badgefable_design_shadow_opacity'], 0, 100, 25 );
+		$value['badgefable_design_shadow_opacity']      = $this->clampInt( $value['badgefable_design_shadow_opacity'] ?? $d['badgefable_design_shadow_opacity'], 0, 100, 80 );
 		$value['badgefable_design_offset_x']            = $this->clampInt( $value['badgefable_design_offset_x'] ?? $d['badgefable_design_offset_x'], 0, 100, 8 );
 		$value['badgefable_design_offset_y']            = $this->clampInt( $value['badgefable_design_offset_y'] ?? $d['badgefable_design_offset_y'], 0, 100, 8 );
 		$value['badgefable_design_mobile_proportional'] = empty( $value['badgefable_design_mobile_proportional'] ) ? 0 : 1;
@@ -791,6 +796,17 @@ class StyleController extends BaseController {
 		$glyphs                          = $this->iconGlyphs();
 		$icon                            = isset( $value['badgefable_design_icon'] ) ? sanitize_key( (string) $value['badgefable_design_icon'] ) : '';
 		$value['badgefable_design_icon'] = ( '' === $icon || isset( $glyphs[ $icon ] ) ) ? $icon : '';
+
+		// Default badge texts: text only, trimmed and capped like custom text.
+		foreach ( array( 'sale', 'new', 'featured', 'bestseller' ) as $badgefable_label_type ) {
+			$badgefable_label_key = 'badgefable_label_' . $badgefable_label_type;
+			if ( array_key_exists( $badgefable_label_key, $value ) ) {
+				$badgefable_label               = trim( sanitize_text_field( (string) $value[ $badgefable_label_key ] ) );
+				$value[ $badgefable_label_key ] = function_exists( 'mb_substr' )
+					? mb_substr( $badgefable_label, 0, BadgeManager::MAX_TEXT_LENGTH )
+					: substr( $badgefable_label, 0, BadgeManager::MAX_TEXT_LENGTH );
+			}
+		}
 
 		$value['badgefable_design_position'] = in_array( $value['badgefable_design_position'] ?? '', array( 'top-left', 'top-right', 'bottom-left', 'bottom-right' ), true )
 			? $value['badgefable_design_position']
@@ -816,6 +832,10 @@ class StyleController extends BaseController {
 	 */
 	public function registerAdminFields() {
 		$sections = array(
+			'badgefable_badge_texts'       => array(
+				'title' => __( 'Badge texts', 'badgefable' ),
+				'desc'  => __( 'Default text shown on each badge type. Leave a field empty to use the translated default, which follows the site language.', 'badgefable' ),
+			),
 			'badgefable_design_typography' => array(
 				'title' => __( 'Typography', 'badgefable' ),
 				'desc'  => __( 'Desktop badge text size, weight and alignment.', 'badgefable' ),
@@ -883,6 +903,10 @@ class StyleController extends BaseController {
 			'badgefable_design_position'     => array( __( 'Position', 'badgefable' ), 'position', array(), 'badgefable_design_position' ),
 			'badgefable_design_offset_x'     => array( __( 'Horizontal offset (px)', 'badgefable' ), 'number', array( 0, 100 ), 'badgefable_design_position' ),
 			'badgefable_design_offset_y'     => array( __( 'Vertical offset (px)', 'badgefable' ), 'number', array( 0, 100 ), 'badgefable_design_position' ),
+			'badgefable_label_sale'          => array( __( 'Sale badge text', 'badgefable' ), 'text', array(), 'badgefable_badge_texts' ),
+			'badgefable_label_new'           => array( __( 'New badge text', 'badgefable' ), 'text', array(), 'badgefable_badge_texts' ),
+			'badgefable_label_featured'      => array( __( 'Featured badge text', 'badgefable' ), 'text', array(), 'badgefable_badge_texts' ),
+			'badgefable_label_bestseller'    => array( __( 'Best Seller badge text', 'badgefable' ), 'text', array(), 'badgefable_badge_texts' ),
 		);
 
 		foreach ( $fields as $key => $field ) {
@@ -928,7 +952,7 @@ class StyleController extends BaseController {
 		$glyphs = $this->iconGlyphs();
 		foreach ( $this->icons() as $value => $label ) {
 			$glyph = isset( $glyphs[ $value ] ) ? $glyphs[ $value ] : '';
-			echo '<option value="' . esc_attr( (string) $value ) . '" data-glyph="' . esc_attr( $glyph ) . '"' . selected( (string) $s['badgefable_design_icon'], (string) $value, false ) . '>' . esc_html( $this->iconOptionLabel( $value, $label ) ) . '</option>';
+			echo '<option value="' . esc_attr( (string) $value ) . '" data-glyph="' . esc_attr( $glyph ) . '"' . selected( (string) $s['badgefable_design_icon'], (string) $value, false ) . '>' . esc_html( $label ) . '</option>';
 		}
 		echo '</select>';
 		$this->iconThumb( $s['badgefable_design_icon'] );
@@ -1146,6 +1170,27 @@ class StyleController extends BaseController {
 
 		if ( 'media' === $type ) {
 			$this->mediaControl( $key, $value );
+			return;
+		}
+
+		if ( 'text' === $type ) {
+			$placeholder = isset( $args['placeholder'] ) ? (string) $args['placeholder'] : '';
+
+			// Default badge texts: hint with the translated default value.
+			if ( '' === $placeholder && 0 === strpos( $key, 'badgefable_label_' ) ) {
+				$label_defaults = ( new BadgeManager() )->getDefaultLabels();
+				$label_type     = substr( $key, strlen( 'badgefable_label_' ) );
+				$placeholder    = isset( $label_defaults[ $label_type ] ) ? $label_defaults[ $label_type ] : '';
+			}
+
+			printf(
+				'<input type="text" id="%1$s" name="%2$s" value="%3$s" maxlength="%5$d" class="regular-text" placeholder="%4$s" />',
+				esc_attr( $key ),
+				esc_attr( $name ),
+				esc_attr( (string) $value ),
+				esc_attr( $placeholder ),
+				(int) BadgeManager::MAX_TEXT_LENGTH
+			);
 			return;
 		}
 
@@ -1536,7 +1581,7 @@ class StyleController extends BaseController {
 	 */
 	protected function shadowAlpha( $opacity ) {
 		if ( '' === (string) $opacity || ! is_numeric( $opacity ) ) {
-			return '0.25';
+			return '0.8';
 		}
 
 		$value = max( 0, min( 100, (int) $opacity ) );
@@ -1600,7 +1645,7 @@ class StyleController extends BaseController {
 
 		$x      = ( null === $x ) ? 0 : $x;
 		$y      = ( null === $y ) ? 2 : $y;
-		$blur   = ( null === $blur ) ? 6 : $blur;
+		$blur   = ( null === $blur ) ? 1 : $blur;
 		$spread = ( null === $spread ) ? 0 : $spread;
 
 		$rgba = $this->hexToRgba( $color, $this->shadowAlpha( $opacity ) );

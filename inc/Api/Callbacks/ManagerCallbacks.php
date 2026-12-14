@@ -71,6 +71,13 @@ class ManagerCallbacks extends BaseController {
 			$output['badgefable_rules_max_badges'] = max( 0, min( 20, (int) $input['badgefable_rules_max_badges'] ) );
 		}
 
+		// Merchant-facing default badge texts (Badge texts section).
+		foreach ( $input as $key => $value ) {
+			if ( 0 === strpos( (string) $key, 'badgefable_label_' ) ) {
+				$output[ $key ] = is_scalar( $value ) ? sanitize_text_field( (string) $value ) : '';
+			}
+		}
+
 		return $output;
 	}
 

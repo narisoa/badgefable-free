@@ -50,8 +50,9 @@ if ( '' !== $badgefable_badge_media ) {
 				'sizes'    => true,
 			),
 			'span' => array(
-				'class'       => true,
-				'aria-hidden' => true,
+				'class'                => true,
+				'aria-hidden'          => true,
+				'data-badgefable-icon' => true,
 			),
 		)
 	);

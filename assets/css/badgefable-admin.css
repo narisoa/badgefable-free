@@ -237,6 +237,8 @@
 .badgefable-settings-form .badgefable-icon-thumb{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;background:#fff;border:1px solid #dcdcde;border-radius:6px;overflow:hidden;box-sizing:border-box;font-size:20px;line-height:1;}
 .badgefable-settings-form .badgefable-icon-thumb[hidden]{display:none !important;}
 .badgefable-settings-form .badgefable-icon-thumb__glyph{line-height:1;}
+.badgefable-icon-thumb__glyph::before{content:attr(data-glyph);display:inline-block;line-height:1;}
+.badgefable-badge-icon::before{content:attr(data-badgefable-icon);display:inline-block;line-height:1;}
 
 /* "Use image as the badge" radio group (same in every panel). */
 .badgefable-settings-form .badgefable-image-mode{display:flex;flex-direction:column;gap:6px;}
@@ -276,9 +278,9 @@
 /* Master-detail (per-type / per-text): list on the left, one form on the right. */
 .badgefable-md{display:block;}
 .badgefable-md.is-enhanced{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;align-items:start;}
-.badgefable-md__nav{display:none;flex-direction:column;gap:4px;background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:8px;position:sticky;top:32px;}
+.badgefable-md__nav{display:none;flex-direction:column;gap:2px;background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:6px;position:sticky;top:32px;}
 .badgefable-md.is-enhanced .badgefable-md__nav{display:flex;}
-.badgefable-md__item{-webkit-appearance:none;appearance:none;display:flex;align-items:center;width:100%;text-align:left;min-height:36px;padding:8px 10px;margin:0;border:0;border-radius:6px;background:transparent;color:#1d2327;font:inherit;font-size:13px;font-weight:500;line-height:1.2;cursor:pointer;}
+.badgefable-md__item{-webkit-appearance:none;appearance:none;display:flex;align-items:center;gap:8px;width:100%;text-align:left;min-height:30px;padding:5px 10px;margin:0;border:0;border-radius:6px;background:transparent;color:#1d2327;font:inherit;font-size:13px;font-weight:500;line-height:1.15;cursor:pointer;}
 .badgefable-md__item:hover{background:#F0F4FF;color:#1b2a3d;}
 .badgefable-md__item:focus-visible{outline:2px solid #1769E8;outline-offset:2px;}
 .badgefable-md__item.is-active{background:#1769E8;color:#fff;font-weight:600;cursor:default;}
@@ -286,6 +288,16 @@
 .badgefable-md.is-enhanced .badgefable-md__panel{display:none;}
 .badgefable-md.is-enhanced .badgefable-md__panel.is-active{display:block;}
 .badgefable-md.is-enhanced .badgefable-md__panel .badgefable-style-group{border:0;border-radius:0;margin:0;background:transparent;}
+.badgefable-md__item-visual{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:5px;overflow:hidden;background:#f0f0f1;border:1px solid #e2e6ec;}
+.badgefable-md__item-visual img{width:22px;height:22px;object-fit:contain;display:block;}
+.badgefable-md__item-label{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.badgefable-effective-visual{display:flex;align-items:center;gap:8px;margin:0 0 12px;padding:8px 10px;background:#f6f7f8;border:1px solid #e2e6ec;border-radius:8px;font-size:12px;color:#50575e;}
+.badgefable-effective-visual__label{font-weight:600;color:#1d2327;white-space:nowrap;}
+.badgefable-effective-visual__value{display:inline-flex;align-items:center;gap:8px;min-width:0;flex-wrap:wrap;}
+.badgefable-effective-visual__thumb{width:28px;height:28px;object-fit:contain;border-radius:5px;background:#fff;border:1px solid #e2e6ec;flex:0 0 auto;}
+.badgefable-effective-visual__name{font-weight:600;color:#1d2327;word-break:break-all;}
+.badgefable-effective-visual__tag{display:inline-block;padding:2px 7px;border-radius:999px;background:#e8f0fe;color:#1d4ed8;font-size:11px;font-weight:600;white-space:nowrap;}
+.badgefable-effective-visual__none{color:#667085;}
 @media (max-width:960px){
 	.badgefable-md.is-enhanced{grid-template-columns:1fr;}
 	.badgefable-md__nav{position:static;flex-direction:row;flex-wrap:wrap;}
@@ -385,9 +397,12 @@
 .badgefable-live-preview__toggle:focus-visible{outline:2px solid #1769E8;outline-offset:1px;}
 .badgefable-live-preview__chevron{font-size:11px;line-height:1;transition:transform .18s ease;}
 .badgefable-live-preview.is-open .badgefable-live-preview__chevron{transform:rotate(180deg);}
-.badgefable-live-preview__stage{display:flex;align-items:center;justify-content:center;min-height:64px;padding:12px;background:#f6f7f8;overflow:auto;}
+.badgefable-live-preview__stage{display:flex;align-items:center;justify-content:center;min-height:64px;padding:12px;background:#9ca3af;overflow:auto;}
 .badgefable-live-preview:not(.is-open) .badgefable-live-preview__stage{display:none;}
 @media (max-width:782px){.badgefable-live-preview{right:16px;bottom:16px;}}
+.badgefable-live-preview__meta{padding:6px 12px 8px;border-top:1px solid #f0f0f1;font-size:11px;color:#646970;text-align:center;}
+.badgefable-live-preview__meta[hidden]{display:none;}
+.badgefable-live-preview:not(.is-open) .badgefable-live-preview__meta{display:none;}
 
 /* Badge background control (segmented Solid/Gradient + color rows + angle). */
 .badgefable-bgfield{border:1px solid #e2e6ec;border-radius:10px;background:#fff;padding:10px 12px;box-sizing:border-box;}

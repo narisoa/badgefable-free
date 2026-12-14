@@ -375,6 +375,7 @@ if ( 'rules' === $active_tab ) {
             'label'    => __( 'General', 'badgefable' ),
             'sections' => array(
                 'badgefable_index',
+                'badgefable_badge_texts',
                 'badgefable_design_typography',
                 'badgefable_design_spacing',
                 'badgefable_design_colors',
@@ -548,6 +549,7 @@ if ( 'rules' === $active_tab ) {
     // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by templates/badge.php.
     ?>
 					</div>
+					<div class="badgefable-live-preview__meta" data-badgefable-preview-meta hidden></div>
 				</div>
 			</div>
 		<?php 

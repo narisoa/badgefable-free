@@ -92,3 +92,13 @@
 /* Mobile sizing is handled entirely by the responsive scale in the inline
    settings CSS (see StyleController::buildBaseCss()), so the front stylesheet
    only carries the desktop defaults. */
+
+/* Built-in icon glyphs live in a data attribute and are painted by CSS. Keeping
+   the emoji out of a text node prevents WordPress / browser emoji replacers from
+   turning it into a (possibly broken) Twemoji <img>; the glyph renders natively
+   and identically in the admin preview and on the storefront. */
+.badgefable-badge-icon::before {
+	content: attr(data-badgefable-icon);
+	display: inline-block;
+	line-height: 1;
+}

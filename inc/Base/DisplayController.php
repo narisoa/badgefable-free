@@ -444,8 +444,9 @@ class DisplayController extends BaseController {
 				'data-badgefable-variation-badges' => true,
 			),
 			'span' => array(
-				'class'       => true,
-				'aria-hidden' => true,
+				'class'                => true,
+				'aria-hidden'          => true,
+				'data-badgefable-icon' => true,
 			),
 			'img'  => array(
 				'src'           => true,
